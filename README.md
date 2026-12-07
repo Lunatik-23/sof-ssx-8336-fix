@@ -1,4 +1,7 @@
 # sof-ssx-8336-fix
+
+## Disclaimer – I am not a developer, engineer, or anything of the sort; I’m just an ordinary user :)
+
 This repo created for fix problem with sof-essx8336 audio
 
 I'm use this for my laptop (Chuwi Corebook XPro) ZCoBXplY2H220700811
@@ -13,7 +16,8 @@ I do NOT guarantee a fix, but it might be of help to you. I used it on Arch GNU/
 But if you have problems with audio - you can try
 
 mini-tutorial:
-- Mv configs (ucm2, wireplumber) to ~/.config
+- tar -xf sound-es-8336-fix.tar
+- Move configs (ucm2, wireplumber) to ~/.config
 - Chmod +x fix-audio.sh and ./fix-audio.sh
 - reboot
 - Done
