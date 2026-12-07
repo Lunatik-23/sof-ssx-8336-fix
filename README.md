@@ -1,2 +1,19 @@
 # sof-ssx-8336-fix
 This repo created for fix problem with sof-essx8336 audio
+
+I'm use this for my laptop (Chuwi Corebook XPro) ZCoBXplY2H220700811
+sound-es-8336-fix.tar - configs (ucm2) , (wireplubmer) 
+fix-audio.sh - script
+
+This audio chip (ES 8336) is quite finicky on Linux. I struggled with it for a long time, but I managed to fix it using Claude and my own knowledge.
+This was my 3rd or 4th attempt :)
+
+I’ve shared this repository in the hope that it might help others resolve this issue, should they encounter it.
+I do NOT guarantee a fix, but it might be of help to you. I used it on Arch GNU/Linux.
+But if you have problems with audio - you can try
+
+mini-tutorial:
+- Mv configs (ucm2, wireplumber) to ~/.config
+- Chmod +x fix-audio.sh and ./fix-audio.sh
+- reboot
+- Done
