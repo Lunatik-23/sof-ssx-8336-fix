@@ -4,7 +4,8 @@
 
 This repo created for fix problem with sof-essx8336 audio
 
-I'm use this for my laptop (Chuwi Corebook XPro) ZCoBXplY2H220700811
+I'm use this for my laptop (Chuwi Corebook XPro) **ZCoBXplY2H220700811**
+
 sound-es-8336-fix.tar - configs (ucm2) , (wireplubmer) 
 fix-audio.sh - script
 
@@ -17,7 +18,7 @@ But if you have problems with audio - you can try
 
 mini-tutorial:
 - tar -xf sound-es-8336-fix.tar
-- Move configs (ucm2, wireplumber) to ~/.config
-- Chmod +x fix-audio.sh and ./fix-audio.sh
+- Move configs (ucm2, wireplumber) to ~/.config (mv ucm2 wureplumber ~/.config)
+- Use "chmod +x fix-audio.sh" and "./fix-audio.sh"
 - reboot
 - Done
