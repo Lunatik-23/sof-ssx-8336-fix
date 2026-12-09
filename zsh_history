@@ -1,0 +1,1856 @@
+: 1796477483:0;sudo pacman -S ttf-jetbrains-mono-nerd
+: 1796477488:0;reboot
+: 1796477516:0;niri --session
+: 1796477552:0;ls .config
+: 1796477567:0;sudo pacman -S awww tlp zathura zathura-pdf-mupdf zed mako cmus cava micro 
+: 1796477600:0;fastfetch 
+: 1796477612:0;sudo pacman -S mesa vulkan-intel intel-media-driver libva-utils\
+
+: 1796477638:0;sudo pacman -S mesa vulkan-intel intel-media-driver libva-utils sof-firmware pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber\
+\
+
+: 1796477702:0;sudo pacman -S mesa vulkan-intel intel-media-driver libva-utils sof-firmware pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber intel-ucode
+: 1796477721:0;clear
+: 1796477726:0;sudo pacman -S obsidian
+: 1796477746:0;reboot
+: 1796477774:0;niri --session
+: 1796477786:0;awww-daemon
+: 1796477849:0;micro .config/niri/autostart.kdl
+: 1796477864:0;niri --session
+: 1796477875:0;cd /usr/share/applications
+: 1796477875:0;ls
+: 1796477901:0;sudo rm footclient.desktop foot-server.desktop imv.desktop imv-dir.desktop intent.cache mpv.desktop org.gnupg.pinentry-qt.desktop qv4l2.desktop xdg-desktop-portal-gtk.desktop xgpsspeed.desktop xgps.desktop qvidcap.desktop 
+: 1796477915:0;sudo pacman -S brightnessctl
+: 1796477924:0;cat /etc/tlp.conf
+: 1796477927:0;sudo tlp power-saver
+: 1796477936:0;sudo systemctl enable tlp.service
+: 1796477951:0;micro .config/niri/autostart.kdl
+: 1796477966:0;micro .config/niri/binds.kdl
+: 1796477977:0;sudo pacman -S wl-clipboard
+: 1796477987:0;micro .config/niri/autostart.kdl
+: 1796478024:0;micro .config/niri/binds.kdl
+: 1796480375:0;fastfetch 
+: 1796480394:0;curl -L https://raw.githubusercontent.com/sbugzu/gruvbox-zsh/master/gruvbox.zsh-theme > ~/.oh-my-zsh/custom/themes/gruvbox.zsh-theme
+: 1796480399:0;micro .zshrc
+: 1796480640:0;ls
+: 1796480641:0;cd Downloads
+: 1796480641:0;ls
+: 1796480645:0;tar -xf backup.tar
+: 1796480712:0;ls
+: 1796480715:0;cd Lunatik
+: 1796480715:0;ls
+: 1796480717:0;cd ..
+: 1796480719:0;mv Lunatik ~/
+: 1796480720:0;cd
+: 1796480721:0;cd Lunatik
+: 1796481299:0;sudo tlp balanced
+: 1796483067:0;yt-dlp https://www.youtube.com/watch\?v\=IIJCiGOcFKA
+: 1796483073:0;sudo pacman -S yt-dlp
+: 1796483084:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796483088:0;yt-dlp https://www.youtube.com/watch\?v\=IIJCiGOcFKA
+: 1796483124:0;ls
+: 1796483133:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796483137:0;rm Ukraine\ war\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ bodies\ Ukraine\ \[IIJCiGOcFKA\].mkv
+: 1796483141:0;yt-dlp https://www.youtube.com/watch\?v\=IIJCiGOcFKA
+: 1796483175:0;yt-dlp https://www.youtube.com/watch\?v\=SNbVOfF5mGk\&rco\=1
+: 1796483657:0;yt-dlp https://www.youtube.com/watch\?v\=SNbVOfF5mGk\&rco\=1 ----cookies-from-browser firefox
+: 1796483668:0;yt-dlp https://www.youtube.com/watch\?v\=SNbVOfF5mGk\&rco\=1 --cookies-from-browser
+: 1796483671:0;yt-dlp https://www.youtube.com/watch\?v\=SNbVOfF5mGk\&rco\=1 --cookies-from-browser firefox
+: 1796483758:0;yt-dlp https://www.tiktok.com/@tital_of/video/7694298149434805511
+: 1796483816:0;clear
+: 1796483819:0;ls
+: 1796483822:0;rmdir Downloads
+: 1796483823:0;ls Downloads
+: 1796483826:0;rm -rf Downloads 
+: 1796483827:0;ls 
+: 1796483840:0;l
+: 1796484013:0;mako
+: 1796484015:0;ls
+: 1796484016:0;clear
+: 1796484020:0;fastfetch 
+: 1796484034:0;clear
+: 1796484035:0;l
+: 1796484038:0;cd
+: 1796484040:0;du -sh Lunatik
+: 1796485325:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796485327:0;yt-dlp https://www.tiktok.com/@orkorez_trd/video/7713593242842893575
+: 1796485594:0;yt-dlp https://www.tiktok.com/@aaaa_228_/video/7702218564102655253
+: 1796485872:0;yt-dlp https://t.me/m8l8tx311/652
+: 1796486311:0;yt-dlp https://t.me/m8l8tx311/817
+: 1796486321:0;l
+: 1796486363:0;clear
+: 1796486365:0;yt-dlp https://t.me/m8l8tx311/817
+: 1796486400:0;yt-dlp --trim-filenames 100 "https://t.me/m8l8tx311/817"\
+
+: 1796486514:0;yt-dlp --trim-filenames 100 "https://t.me/m8l8tx311/805Ѓ�\
+
+: 1796486516:0;yt-dlp --trim-filenames 100 "https://t.me/m8l8tx311/805"\
+
+: 1796487571:0;cd Downloads
+: 1796487571:0;ls
+: 1796487572:0;cd
+: 1796487573:0;cd Ѓ�авантаженну�
+: 1796487573:0;ls
+: 1796487577:0;mpv c8a5f0164b.mp4
+: 1796487581:0;mpv b6fd69263a.mp4
+: 1796487586:0;mpv bc3ec00476.mp4
+: 1796487626:0;rm bc3ec00476.mp4
+: 1796487632:0;mpv *
+: 1796487656:0;imv *
+: 1796487669:0;mv * ~/Lunatik/03_Archive/Data\ Set\ 3/
+: 1796487670:0;cd
+: 1796487672:0;cd Lunatik/03_Archive/Data\ Set\  
+: 1796487675:0;cd Lunatik/03_Archive/Data\ Set\ 3
+: 1796487675:0;ls
+: 1796487676:0;clear
+: 1796487677:0;ls
+: 1796487696:0;mv b6fd69263a.mp4 c8a5f0164b.mp4 image.jpg Screenshot\ 2026-12-05\ at\ 17-53-39\ Ѓ�Ѓ�ХЃ�Ѓ�\ Ѓ�Ѓ�Ѓ�Ѓ�ЯЃ�Ѓ�\ ⃼��\  �\ Telegram.png Screenshot\ 2026-12-05\ at\ 17-54-56\ ꃱ����������������������������\ ������������Z������������������\ ��������������������ꃱ�\  �\ Telegram.png Screenshot\ 2026-12-05\ at\ 17-56-18\ Ukrainian\ soldiers\ pose\ with\ Russian\ soldier �s\ skull\  �\ GoreCenter.png Screenshot\ 2026-12-05\ at\ 17-56-27\ ꃱ����������������������������\ ������������Z������������������\ ��������������������ꃱ�\  �\ Telegram.png War\ in\ Ukraine
+: 1796487697:0;cd War\ in\ Ukraine
+: 1796487697:0;ls
+: 1796487698:0;clear
+: 1796487699:0;ls
+: 1796487704:0;mkdir Fidi-midi
+: 1796487707:0;mv *.mp4 Fidi-midi
+: 1796487707:0;ls
+: 1796487713:0;mv *.png Fidi-midi
+: 1796487717:0;ls
+: 1796487721:0;mv *.webm Fidi-midi
+: 1796487722:0;ls
+: 1796487726:0;mv image.jpg Fidi-midi 
+: 1796487732:0;mpv Ukraine\ war\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ bodies\ Ukraine\ \[IIJCiGOcFKA\].mkv
+: 1796487738:0;rm Ukraine\ war\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ soldiers\ ｃ�\ dead\ Russian\ bodies\ Ukraine\ \[IIJCiGOcFKA\].mkv
+: 1796487739:0;ls
+: 1796487741:0;ls Fidi-midi
+: 1796487741:0;l
+: 1796487744:0;clear
+: 1796487746:0;cd Karymat
+: 1796487746:0;ls
+: 1796487748:0;mpv *
+: 1796487758:0;cd ..
+: 1796487758:0;ls
+: 1796487762:0;mpv ls
+: 1796487764:0;cd Karymat
+: 1796487765:0;ls
+: 1796487768:0;cd ../Fidi-midi
+: 1796487769:0;ls
+: 1796487775:0;mpv *.mp4
+: 1796487815:0;mpv у�у�ду�\ му�ду�\ \#у�кр\ \#героу�\ \#у�у�у�васу�\ \#лопатау�елендж\ \#fup\ \ \[7694298149434805511\].mp4 Эдит\ легенде\ \#сергу�ймакаренко\ \#макаренко\ \#у�идимиди\ \[7702218564102655253\].mp4
+: 1796487822:0;rm у�у�ду�\ му�ду�\ \#у�кр\ \#героу�\ \#у�у�у�васу�\ \#лопатау�елендж\ \#fup\ \ \[7694298149434805511\].mp4
+: 1796487823:0;mpv у�у�ду�\ му�ду�\ \#у�кр\ \#героу�\ \#у�у�у�васу�\ \#лопатау�елендж\ \#fup\ \ \[7694298149434805511\].mp4 Эдит\ легенде\ \#сергу�ймакаренко\ \#макаренко\ \#у�идимиди\ \[7702218564102655253\].mp4
+: 1796487840:0;ls
+: 1796487841:0;cd ..
+: 1796487842:0;ls
+: 1796487843:0;cd ..
+: 1796487845:0;du -sh War\ in\ Ukraine
+: 1796487846:0;cd
+: 1796488582:0;cd Ѓ�авантаженну�
+: 1796488584:0;yt-dlp https://www.tiktok.com/@footage_me1/video/7607530198036172039
+: 1796488652:0;yt-dlp https://www.tiktok.com/@0_0_mems_0_0/video/7711331026873634049\?q\=%D0%BC%D0%B5%D0%BB%D1%81%D1%82%D1%80%D0%BE%D0%B9%20\&t\=1796488630155
+: 1796488893:0;yt-dlp https://www.tiktok.com/@drunov_/video/7643892052702334228\?q\=%D0%BC%D0%B5%D0%BB%D1%81%D1%82%D1%80%D0%BE%D0%B9%20\&t\=1796488630155
+: 1796489443:0;cd Ѓ�авантаженну�
+: 1796489443:0;ls
+: 1796489477:0;mpv Ѓ�лу�у�у�у�ту�\ замедленнау�\ версиу�.\ Фу�таж\ Ѓ�еллстроу�\ Mellstroy\ footage@Ѓ�ему�\ Ѓ�...\ \[7607530198036172039\].mp4 
+: 1796489584:0;cd Ѓ�авантаженну�
+: 1796489585:0;mpv Ѓ�лу�у�у�у�ту�\ замедленнау�\ версиу�.\ Фу�таж\ Ѓ�еллстроу�\ Mellstroy\ footage@Ѓ�ему�\ Ѓ�...\ \[7607530198036172039\].mp4 
+: 1796489631:0;cd Ѓ�авантаженну�
+: 1796489632:0;ls
+: 1796489639:0;mv * ~/Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/
+: 1796489642:0;cd
+: 1796489645:0;cd Lunatik/03_Archive/Data\ Set\ 3
+: 1796489647:0;cd extra-gavno-pack
+: 1796489647:0;ls
+: 1796489649:0;mpv *.mp4
+: 1796489846:0;sudo systemctl restart pipewire wireplumber pipewire-pulse
+: 1796489858:0;mpv *.mp4
+: 1796489862:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+
+: 1796489864:0;mpv *.mp4
+: 1796489943:0;cd Lunatik/03_Archive/Data\ Set\ 3
+: 1796489944:0;ls
+: 1796489948:0;tar -cvf extra-gavno-pack
+: 1796489966:0;tar -cvf gavno 50Хейтеров.zip
+: 1796489968:0;ls
+: 1796489975:0;rm ga gavno
+: 1796489978:0;ls
+: 1796489986:0;tar -cvf gavno.tar extra-gavno-pack
+: 1796489997:0;tar -czvf gavno.tar extra-gavno-pack
+: 1796489999:0;ls
+: 1796490002:0;rm gavno.tar 
+: 1796490012:0;tar -czvf gavno.tar.gz extra-gavno-pack
+: 1796490014:0;ls
+: 1796490020:0;du -sh extra-gavno-pack gavno.tar.gz
+: 1796490233:0;yt-dlp https://www.youtube.com/watch\?v\=ClKVkdovuh8
+: 1796490248:0;sudo pacman -S jdk8-openjdk
+: 1796490281:0;cd Downloads
+: 1796490283:0;ls
+: 1796490283:0;cd
+: 1796490284:0;cd Ѓ�авантаженну�
+: 1796490285:0;ls
+: 1796490288:0;java -jar LegacyLauncher.jar
+: 1796490366:0;mv LegacyLauncher.jar ~/
+: 1796490370:0;rm ferritecore-2.1.1-fabric-1.16.5.jar lazydfu-0.1.1-1.16.5-fabric.jar lithium-fabric-mc1.16.5-0.6.6.jar modernfix-fabric-5.18.0mc1.16.5.jar sodium-fabric-mc1.16.5-0.2.0+build.4.jar 
+: 1796490371:0;ls
+: 1796490412:0;cd Lunatik/03_Archive/Data\ Set\ 3/
+: 1796490413:0;ls
+: 1796490417:0;cd extra-gavno-pack
+: 1796490418:0;ls
+: 1796490420:0;cd ../games
+: 1796490421:0;ls
+: 1796490423:0;cd ../
+: 1796490424:0;ls
+: 1796490436:0;mv twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 ~/Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/
+: 1796490437:0;ls
+: 1796490444:0;rmdir *
+: 1796490445:0;ls
+: 1796490449:0;clear
+: 1796490491:0;fastfetch 
+: 1796490502:0;cd Ѓ�авантаженну�
+: 1796490503:0;ls
+: 1796490504:0;cd
+: 1796490505:0;l
+: 1796490507:0;java -jar LegacyLauncher.jar
+: 1796490550:0;sudo pacman -S xwayland-satellite\
+
+: 1796490560:0;xwayland-satellite\
+
+: 1796490563:0;java -jar LegacyLauncher.jar
+: 1796490573:0;micro ~/.config/niri/autostart.kdl
+: 1796490614:0;DISPLAY=:0 java -jar LegacyLauncher.jar
+: 1796490747:0;echo $DISPLAY && pgrep -a xwayland-satellite\
+\
+
+: 1796491129:0;ду�
+: 1796491130:0;ls
+: 1796491131:0;cd Ѓ�авантаженну�
+: 1796491132:0;ls
+: 1796491145:0;mv *.jar ~/.minecraft/mods
+: 1796491150:0;mv Faithful-32x-1.16.5.zip ~/.minecraft/resourcepacks
+: 1796491151:0;ls
+: 1796491151:0;cd
+: 1796491153:0;rmdir Ѓ�авантаженну�
+: 1796491154:0;rmdir Downloads
+: 1796491157:0;rm -rf Pictures
+: 1796491161:0;rm Twitch＃�\ mellstroy\ Ѓ�азвитие\ \ \ \ \#мем\ \#жиза\ \#у�кола\ \[ClKVkdovuh8\].webm 
+: 1796491162:0;java -jar LegacyLauncher.jar
+: 1796491279:0;cd .minecraft/mods
+: 1796491280:0;ls
+: 1796491288:0;rm *
+: 1796491422:0;mv ~/Ѓ�авантаженну�/* .
+: 1796491423:0;ls
+: 1796491662:0;cd .minecraft/mods
+: 1796491663:0;ls
+: 1796491666:0;mkdri 1.16.5
+: 1796491671:0;mkdir 1.16.5
+: 1796491676:0;mv *.jar 1.16.5
+: 1796491677:0;ls
+: 1796491679:0;mv 1.16.5 ~/
+: 1796491776:0;ду�
+: 1796491777:0;ls
+: 1796491781:0;ls ~/
+: 1796491787:0;mv ~/Ѓ�авантаженну�/* .
+: 1796491953:0;ls
+: 1796491963:0;rm -rf .minecraft/mods/*
+: 1796491967:0;ls
+: 1796491968:0;niri --session
+: 1796492140:0;ls Ѓ�авантаженну�
+: 1796492145:0;mv Ѓ�авантаженну�/* .minecraft/mods
+: 1796492151:0;java -jar LegacyLauncher.jar
+: 1796492210:0;mv Ѓ�авантаженну�/* .minecraft/mods
+: 1796492276:0;mv Ѓ�авантаженну�/* .minecraft/resourcepacks
+: 1796492454:0;mv ~/Ѓ�авантаженну�/* .
+: 1796492456:0;ls
+: 1796492461:0;mv PortihPVP-1-21-11-_1.zip .minecraft/resourcepacks
+: 1796494242:0;java -jar LegacyLauncher.jar
+: 1796499310:0;cd Ѓ�авантаженну�
+: 1796499313:0;chmod +x albion-online-setup
+: 1796499313:0;./albion-online-setup
+: 1796499511:0;rm -rf .cache .local 1.16.5 Downloads LegacyLauncher.jar Ѓ�авантаженну� .tlauncher .minecraft .java 
+: 1796499517:0;sudo pacman -Rns jdk8-openjdk xwayland-satellite\
+
+: 1796499532:0;fastfetch 
+: 1796499533:0;clear
+: 1796499535:0;l
+: 1796544993:0;niri --session
+: 1796545006:0;./albiononline/Albion-Online
+: 1796545019:0;btop
+: 1796545026:0;sudo pacman -S btop
+: 1796545030:0;btop
+: 1796545036:0;./albiononline/Albion-Online
+: 1796545048:0;./albiononline/game_x64/Albion-Online
+: 1796545256:0;iwctl
+: 1796552056:0;ду�
+: 1796552058:0;ls
+: 1796552066:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi
+: 1796552073:0;mpv 10\ Dead\ Russian\ Soldiers\ ｃ�\ Dead\ Russian\ soldiers\ Ukraine\ ｃ�\ Dead\ Russian\ soldiers\ in\ Ukraine\ \[SNbVOfF5mGk\].webm
+: 1796552082:0;mpv b6fd69263a.mp4
+: 1796552088:0;mpv c8a5f0164b.mp4
+: 1796552102:0;cd ../../extra-gavno-pack
+: 1796552105:0;clear
+: 1796552105:0;ls
+: 1796552114:0;mpv *.mp4 *.webm
+: 1796552271:0;mpv iZkbhpuecJX11YslAL7.mp4
+: 1796556875:0;iwctl
+: 1796558495:0;./albiononline/Albion-Online
+: 1796558504:0;./albiononline/game_x64/Albion-Online
+: 1796558518:0;yt-dlp https://www.youtube.com/watch\?v\=5hpv_Pxtgwg\&list\=RD5hpv_Pxtgwg\&start_radio\=1
+: 1796558532:0;yt-dlp https://www.youtube.com/watch\?v\=5hpv_Pxtgwg\&list\=RD5hpv_Pxtgwg\&start_radio\=
+: 1796558533:0;ls
+: 1796558540:0;yt-dlp https://www.youtube.com/watch\?v\=5hpv_Pxtgwg\&list\=RD5hpv_Pxtgwg\&start_radio\=1 --no-playlist
+: 1796558561:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm --no-vid --loop
+: 1796560681:0;iwctl
+: 1796560764:0;sudo rm -rf .cache .bash_history .local .config/unity3d .config/Sandbox\ Interactive\ GmbH .config/dconf albiononline Downloads FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm Pictures 
+: 1796560768:0;clear
+: 1796560768:0;fastfetch 
+: 1796560771:0;du -sh /
+: 1796560775:0;sudo du -sh /
+: 1796560786:0;sudo pacman -S baobab
+: 1796560796:0;ls
+: 1796560796:0;clear
+: 1796560819:0;sudo rm -rf /var/cache/pacman/pkg/*
+: 1796560849:0;sudo pacman -Rns baobab
+: 1796560859:0;rm -rf .config/menus 
+: 1796560863:0;ls
+: 1796568340:0;l
+: 1796568448:0;ls
+: 1796568451:0;cd Ѓ�авантаженну�/
+: 1796568453:0;chmod +x albion-online-setup
+: 1796568454:0;./albion-online-setup
+: 1796568743:0;cd
+: 1796568747:0;./albiononline/Albion-Online
+: 1796568752:0;btop
+: 1796568755:0;./albiononline/Albion-Online
+: 1796568765:0;./albiononline/launcher/albionlauncher_es.qm
+: 1796568778:0;./albiononline/AlbionOnline.xpm
+: 1796568971:0;sudo pacman -S xwayland-satellite
+: 1796568978:0;echo $DISPLAY   # у�осу� на ку�талт :0
+: 1796568986:0;cd ~/albiononline/launcher\
+QT_QPA_PLATFORM=xcb ./Albion-Online
+: 1796568996:0;xwayland-satellite\
+
+: 1796568998:0;cd ~/albiononline/launcher\
+QT_QPA_PLATFORM=xcb ./Albion-Online
+: 1796570313:0;yt-dlp https://www.youtube.com/watch\?v\=5hpv_Pxtgwg\&list\=RD5hpv_Pxtgwg\&start_radio\=1 --no-playlist
+: 1796570324:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm --no-vid --loop
+: 1796573067:0;iwctl
+: 1796577747:0;niri --session
+: 1796578572:0;fastfetch 
+: 1796578577:0;imv Ѓ�авантаженну�
+: 1796578582:0;rm FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm
+: 1796578597:0;sudo pacman -Rns xwayland-satellite
+: 1796578602:0;sudo rm -rf /var/cache/pacman/pkg/*
+: 1796578615:0;sudo rm -rf .cache .bash_history .local .config/unity3d .config/Sandbox\ Interactive\ GmbH .config/dconf albiononline Downloads FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm Pictures .gnome .kde 
+: 1796578618:0;clear
+: 1796578618:0;fastfetch 
+: 1796578619:0;ls
+: 1796578621:0;imv Ѓ�авантаженну�
+: 1796580328:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi
+: 1796580329:0;cd ..
+: 1796580330:0;ls
+: 1796580333:0;cd ..
+: 1796580337:0;cd extra-gavno-pack
+: 1796580338:0;ls
+: 1796580343:0;mpv *.webm *.mp4
+: 1796580811:0;mpv *.mp4 *.webm
+: 1796580812:0;cd extra-gavno-pack
+: 1796580817:0;cd Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack
+: 1796580818:0;mpv *.mp4 *.webm
+: 1796580942:0;cd
+: 1796580943:0;yt-dlp https://www.youtube.com/watch\?v\=5hpv_Pxtgwg\&list\=RD5hpv_Pxtgwg\&start_radio\=1 --no-playlist
+: 1796580960:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm
+: 1796580964:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm --no-vid --loop
+: 1796581129:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm
+: 1796581171:0;mpv FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm --no-vid --loop
+: 1796581198:485;imv Ѓ�авантаженну�
+: 1796581972:0;python
+: 1796581996:0;python --version
+: 1796582016:0;sudo pacman -Suy
+: 1796582080:0;ls
+: 1796582111:0;mv 2026-12-04-08h50m11s-P7zoK-D--3-9-Account\ Scheduled\ for\ Deletion.eml Lunatik/03_Archive/Data\ Set\ 3/Mail/Tutamail/
+: 1796582112:0;ls
+: 1796582113:0;clear
+: 1796582113:0;ls
+: 1796582116:0;cat c
+: 1796582119:0;rm c
+: 1796582120:0;ls
+: 1796582126:0;rm -rf Downloads FindMyName\ -\ Talking\ shh\ \(takin\ sht\)\ \[5hpv_Pxtgwg\].webm Ѓ�авантаженну� Pictures 
+: 1796582130:0;cd Lunatik/03_Archive/Data\ Set\ 3
+: 1796582130:0;ls
+: 1796582133:0;cd War\ in\ Ukraine
+: 1796582134:0;ls
+: 1796582136:0;cd ..
+: 1796582137:0;ls
+: 1796582140:0;rm gavno.tar.gz
+: 1796582140:0;ls
+: 1796582143:0;cd M
+: 1796582144:0;cd Mech\ Arena
+: 1796582145:0;imv *
+: 1796582191:0;cd Lunatik/04_Projects/
+: 1796582192:0;ls
+: 1796582198:0;clear
+: 1796582202:0;rm -rf Niri-Dotfiles 
+: 1796582203:0;ls
+: 1796582205:0;mkdir sound
+: 1796582209:0;mv ucm2 wireplumber sound
+: 1796582214:0;mkdir fastapi-start && cd fastapi-start\
+python3 -m venv venv\
+source venv/bin/activate\
+pip install "fastapi[standard]"\
+
+: 1796582315:0;fastapi dev main.py\
+
+: 1796582452:0;clear
+: 1796582493:0;cd .config
+: 1796582493:0;ls
+: 1796582495:0;clear
+: 1796582496:0;ls
+: 1796582506:0;sudo pacman -Rns cava
+: 1796582517:0;rm -rf btop cava gtk-3.0 menus 
+: 1796582519:0;clear
+: 1796582901:0;cd .wallpapers/gruvbox
+: 1796582901:0;ls
+: 1796582903:0;cd ..
+: 1796582905:0;mkdir nord
+: 1796582908:0;mv ign_nordic_triangle.png nord
+: 1796582909:0;cd nord
+: 1796582918:0;cat ~/.config/niri/autostart.kdl
+: 1796582936:0;awww img \"$(find ~/.wallpapers/gruvbox -type f | shuf -n 1)\" --transition-type \"$(printf 'simple\nfade\nleft\nright\ntop\nbottom\nwipe\nwave\ngrow\ncenter\nany\nouter' | shuf -n 1)\" --transition-pos \"0.$(shuf -i 10-99 -n 1),0.$(shuf -i 10-99 -n 1)\" --transition-angle \"$(shuf -i 0-359 -n 1)\" --transition-step 90 --transition-fps 60
+: 1796582950:0;awww img \"$(find ~/.wallpapers/nord/* -type f | shuf -n 1)\" --transition-type \"$(printf 'simple\nfade\nleft\nright\ntop\nbottom\nwipe\nwave\ngrow\ncenter\nany\nouter' | shuf -n 1)\" --transition-pos \"0.$(shuf -i 10-99 -n 1),0.$(shuf -i 10-99 -n 1)\" --transition-angle \"$(shuf -i 0-359 -n 1)\" --transition-step 90 --transition-fps 60
+: 1796582967:0;awww img ign_nordic_triangle.png 
+: 1796583014:0;ls
+: 1796583017:0;cd Lunatik/02_Resources
+: 1796583018:0;ls
+: 1796583019:0;cd ..
+: 1796583020:0;cd
+: 1796583022:0;clear
+: 1796583030:0;sudo pacman -Qqt > pkg
+: 1796583034:0;pacman -Qqt > pkg
+: 1796583035:0;cat pkg
+: 1796583671:0;kill 55640
+: 1796583673:0;waybar
+: 1796583788:0;sudo rm -rf .wallpapers/nord 
+: 1796583849:0;waybar
+: 1796583945:0;niri --session
+: 1796584826:0;btop
+: 1796584862:0;ls
+: 1796584863:0;cd Downloads
+: 1796584864:0;ls
+: 1796584865:0;cd
+: 1796584867:0;cd Ѓ�авантаженну�
+: 1796584868:0;ls
+: 1796584871:0;chmod +x helium-0.22.7.1-
+: 1796584874:0;chmod +x helium-0.22.7.1-x86_64.AppImage
+: 1796584877:0;./helium-0.22.7.1-x86_64.AppImage 
+: 1796585426:0;btop
+: 1796585446:0;reboot
+: 1796585470:0;niri --session
+: 1796585475:0;btop
+: 1796585505:0;sudo pacman -Rns xdg-desktop-portal-cosmic
+: 1796585511:0;sudo pacman -Rns xdg-desktop-portal-gtk
+: 1796585515:0;sudo pacman -Rns xdg-desktop-portal
+: 1796585520:0;sudo pacman -Rns xdg-desktop-portal-gtk
+: 1796585541:0;cat /usr/share/applications/firefox.desktop
+: 1796585576:0;cd /usr/share/applications
+: 1796585584:0;micro Helium.desktop
+: 1796585612:0;ls
+: 1796585614:0;cd Ѓ�авантаженну�
+: 1796585615:0;ls
+: 1796585618:0;tar -xf helium-0.22.7.1-arm64_linux.tar.xz
+: 1796585625:0;ls
+: 1796585626:0;cd helium-0.22.7.1-arm64_linux
+: 1796585627:0;ls
+: 1796585647:0;sudo mv helium.desktop /usr/share/applications
+: 1796585656:0;cat helium.desktop
+: 1796585680:0;micro helium.desktop
+: 1796585686:0;ls
+: 1796585693:0;mv Ѓ�авантаженну�/helium-0.22.7.1-arm64_linux .
+: 1796585700:0;rm -rf Ѓ�авантаженну� Downloads pkg Pictures 
+: 1796585701:0;cd helium-0.22.7.1-arm64_linux
+: 1796585701:0;ls
+: 1796585705:0;./helium
+: 1796585737:0;./helium-wrapper
+: 1796585739:0;./helium_crashpad_handler
+: 1796585743:0;./chromedriver
+: 1796585744:0;./chrome
+: 1796585746:0;ls
+: 1796585750:0;chmod +X helium
+: 1796585752:0;./helium
+: 1796585799:0;cd ~ && rm -rf helium-0.22.7.1-arm64_linux\
+
+: 1796586324:0;fastfetch 
+: 1796586329:0;cat pkg
+: 1796586331:0;pacman -Qqt > pkg
+: 1796586333:0;cat pkg
+: 1796586353:0;systemctl --user enable --now pipewire pipewire-pulse wireplumber\
+
+: 1796586503:1;sudo rm /usr/share/applications/helium.desktop
+: 1796586505:0;cd Downloads
+: 1796586506:0;ls
+: 1796586506:0;cd
+: 1796586507:0;rmdir Downloads
+: 1796586508:0;cd Ѓ�авантаженну�
+: 1796586509:0;ls
+: 1796586512:0;tar -xf helium-0.22.7.1-x86_64_linux.tar.xz
+: 1796586518:0;cd helium-0.22.7.1-x86_64_linux
+: 1796586520:0;ls
+: 1796586522:0;./helium
+: 1796586525:0;ls
+: 1796586534:0;imv product_logo_256.png
+: 1796586540:0;cat helium.desktop
+: 1796586550:0;micro helium.desktop
+: 1796586579:0;sudo mv helium.desktop /usr/share/applications
+: 1796586588:0;helium
+: 1796586597:0;sudo mv /usr/share/applications/helium.desktop .
+: 1796586598:0;ls
+: 1796586599:0;clear
+: 1796586600:0;ls
+: 1796586602:0;cd ..
+: 1796586620:0;sudo cp -r helium-0.22.7.1-x86_64_linux /usr/share/applications
+: 1796586626:0;ls
+: 1796586627:0;cd helium-0.22.7.1-x86_64_linux
+: 1796586629:0;ls
+: 1796586637:0;sudo rm -rf /usr/share/applications/helium-0.22.7.1-x86_64_linux 
+: 1796586638:0;ls
+: 1796586646:0;cd
+: 1796586655:0;mv Ѓ�авантаженну�/helium-0.22.7.1-x86_64_linux ~/.helium
+: 1796586660:0;cd .helium
+: 1796586661:0;ls
+: 1796586666:0;micro helium.desktop
+: 1796586686:0;cd .helium/
+: 1796586686:0;ls
+: 1796586692:0;./helium 
+: 1796586694:0;pwd
+: 1796586717:0;sudo mv helium.desktop /usr/share/applications
+: 1796586723:0;ls
+: 1796586726:0;imv product_logo_256.png
+: 1796586732:0;cat /usr/share/applications
+: 1796586735:0;cat /usr/share/applications/helium.desktop
+: 1796586743:0;ks
+: 1796586744:0;ls
+: 1796586763:0;sudo mv product_logo_256.png /usr/share/applications/helium.png
+: 1796586766:0;cd
+: 1796586770:0;cd /usr/share/applications
+: 1796586771:0;ls
+: 1796586772:0;clear
+: 1796586773:0;ls
+: 1796586776:0;cat helium.desktop
+: 1796586778:0;micro helium.
+: 1796586780:0;micro helium.desktop
+: 1796586796:0;cd /usr/share/applications
+: 1796586796:0;l
+: 1796586833:0;btop
+: 1796623167:0;iwctl
+: 1796623247:0;ls
+: 1796623248:0;l
+: 1796623251:0;pacman -Qqt > pkg
+: 1796623253:0;cat pkg
+: 1796623262:0;rm -rf Downloads Ѓ�авантаженну�
+: 1796623263:0;ls
+: 1796623264:0;rm pkg
+: 1796623265:0;l
+: 1796623301:0;rm -fr .npm
+: 1796623302:0;l
+: 1796623307:0;rm -fr .pki 
+: 1796623316:0;rm -rf .cache/
+: 1796623320:0;fastfetch 
+: 1796624784:0;pacman -Qqt > pkg
+: 1796624786:0;cat pkg
+: 1796624823:0;sudo pacman -S xdg-desktop-portal xdg-desktop-portal-gtk
+: 1796624851:0;sudo pacman -S wl-clipboard cliphist
+: 1796624871:0;sudo pacman -S mako
+: 1796624933:0;micro .config/niri/autostart.kdl
+: 1796624947:0;micro .config/niri/binds.kdl
+: 1796625000:0;cliphist
+: 1796625173:0;nohup wl-paste --type text --watch cliphist store >/dev/null 2>&1 &\
+nohup wl-paste --type image --watch cliphist store >/dev/null 2>&1 &\
+nohup mako >/dev/null 2>&1 &\
+nohup waybar >/dev/null 2>&1 &\
+nohup udiskie >/dev/null 2>&1 &\
+
+: 1796625178:0;kill 1015
+: 1796625196:0;micro .config/niri/binds.kdl
+: 1796625218:0;sh -c cliphist list | fuzzel --dmenu | cliphist decode | wl-copy
+: 1796625290:0;micro .config/niri/binds.kdl
+: 1796625295:0;micro .config/fuzzel/fuzzel.ini
+: 1796625324:0;dayr
+: 1796625449:0;sudo pacman -S apostrophe nautilus gnome-calculator gnome-calendar gnome-weather gnome-text-editor gnome-panel
+: 1796625538:0;gnome-panel
+: 1796625550:0;sudo pacman -Rns gnome-panel
+: 1796625617:0;sudo pacman -Rns apostrophe 
+: 1796625642:0;fastfetch 
+: 1796625644:0;clear
+: 1796625646:0;pacman -Qqt > pkg
+: 1796625647:0;cat p
+: 1796625649:0;cat pkg
+: 1796625740:0;sudo pacman -Rns gnome-text-editor
+: 1796625751:0;sudo pacman -Rns nautilus
+: 1796625758:0;fastfetch 
+: 1796625771:0;clear
+: 1796625774:0;pacman -Qqt > pkg
+: 1796625775:0;cat p
+: 1796625776:0;cat pkg
+: 1796625785:0;sudo pacman -Rns firefox
+: 1796625860:0;sudo pacman -Rns gnome-text-editor 
+: 1796625878:0;sudo pacman -Rns apostrophe nautilus gnome-calculator gnome-calendar gnome-weather gnome-text-editor gnome-panel
+: 1796625887:0;sudo pacman -Rns gnome-calculator gnome-calendar gnome-weather 
+: 1796625890:0;fastfetch 
+: 1796625892:0;clear
+: 1796625894:0;pacman -Qqt > pkg
+: 1796625895:0;cat p
+: 1796625897:0;cat pkg
+: 1796626065:0;cd /usr/share/applications
+: 1796626066:0;l
+: 1796626087:0;rm -rf intent.cache btop.desktop xdg-desktop-portal-gtk.desktop mimeinfo.cache 
+: 1796626092:0;sudo rm intent.cache btop.desktop xdg-desktop-portal-gtk.desktop mimeinfo.cache 
+: 1796626110:0;ls
+: 1796626113:0;micro helium.desktop
+: 1796626118:0;cd .helium
+: 1796626118:0;ls
+: 1796626124:0;sudo mv /usr/share/applications/helium.desktop .
+: 1796626131:0;sudo mv /usr/share/applications/helium.png .
+: 1796626457:0;micro main.c
+: 1796626467:0;gcc $(pkg-config --cflags gtk4) -o app main.c $(pkg-config --libs gtk4)\
+./app\
+
+: 1796626482:0;sudo pacman -S base-devel pkgconf gtk4\
+
+: 1796626509:0;gcc $(pkg-config --cflags gtk4) -o app main.c $(pkg-config --libs gtk4)\
+./app\
+
+: 1796626591:0;clear
+: 1796626594:0;micro main.c
+: 1796626828:0;gcc $(pkg-config --cflags gtk4) -o app main.c $(pkg-config --libs gtk4)\
+./app\
+
+: 1796627425:0;sudo pacman -Rns base-devel pkgconf gcc
+: 1796627432:0;clear
+: 1796627432:0;fastfetch 
+: 1796627435:0;pacman -Qqt > pkg
+: 1796627438:0;cat pkg
+: 1796627455:0;clear
+: 1796627460:0;l
+: 1796627465:0;rm app pkg main.c
+: 1796627478:0;rm -rf Downloads Pictures
+: 1796627479:0;ls
+: 1796627501:0;imv .helium/helium.png
+: 1796627504:0;cd .helium
+: 1796627504:0;pwd
+: 1796627518:0;sudo -E micro /usr/share/applications/helium.desktop
+: 1796627563:0;cd .config
+: 1796627564:0;ls
+: 1796627598:0;rm -rf btop dconf evolution pulse systemd mpv mozilla gtk-3.0 nautilus 
+: 1796627599:0;ls
+: 1796627601:0;ls net.imput.helium
+: 1796627603:0;clear
+: 1796627604:0;cd
+: 1796627604:0;ls
+: 1796627605:0;l
+: 1796627651:0;cd Lunatik/04_Projects
+: 1796627652:0;ls
+: 1796627656:0;mkdir pomodro-gtk
+: 1796627684:0;sudo pacman -S --needed base-devel gtk4 pkgconf\
+
+: 1796627692:0;sudo pacman -S rustup\
+rustup default stable\
+
+: 1796627757:0;rm -rf Lunatik/04_Projects/pomodro-gtk
+: 1796627765:0;cd Lunatik/04_Projects/
+: 1796627765:0;ls
+: 1796627767:0;clear
+: 1796627791:0;cargo new Rpomodro
+: 1796627794:0;cd Rpomodro
+: 1796627797:0;clea
+: 1796627800:0;clear
+: 1796627825:0;cargo run
+: 1796627841:0;clear
+: 1796627843:0;cargo add gtk4 --rename gtk
+: 1796627864:0;cargo run
+: 1796628450:0;btop
+: 1796630224:0;yt-dlp https://t.me/logovoalekseianavalnogo/363\?single
+: 1796630233:0;mpv в\ Ѓ�амаре\ неизвестну�й\ благодеу�телу�\ у�бил\ инженера\ Ѓ�ндреу�\ Ѓ�исарева,\ котору�й\ проектировал\ двигатели\ длу�\ самолу�тов\ Ѓ�у�-95Ѓ�Ѓ�\ и\ Ѓ�у�-22M3.\ \[363\].mp4
+: 1796630702:0;yt-dlp https://t.me/logovoalekseianavalnogo/212
+: 1796630755:0;yt-dlp https://t.me/logovoalekseianavalnogo/204
+: 1796630779:0;yt-dlp https://t.me/logovoalekseianavalnogo/202
+: 1796630802:0;yt-dlp https://t.me/logovoalekseianavalnogo/198
+: 1796630894:0;yt-dlp https://t.me/logovoalekseianavalnogo/190
+: 1796630914:0;yt-dlp https://t.me/logovoalekseianavalnogo/179
+: 1796630923:0;l
+: 1796630926:0;mkdir new
+: 1796630931:0;mv Ѓ�оу�\ за\ Ѓ�онеу�у�кий\ аеропорт\ йу�ли\ 242\ дну�\ \[190\].mp4 в\ Ѓ�амаре\ неизвестну�й\ благодеу�телу�\ у�бил\ инженера\ Ѓ�ндреу�\ Ѓ�исарева,\ котору�й\ проектировал\ двигатели\ длу�\ самолу�тов\ Ѓ�у�-95Ѓ�Ѓ�\ и\ Ѓ�у�-22M3.\ \[363\].mp4 Ѓ�ду�т\ про\ Ѓ�Ѓ�Ѓ�Ѓ�\ \[212\].mp4 Ѓ�еймову�рна\ робота\ ву�д\ снайпера\ Ѓ�Ѓ�Ѓ�.\ \[204\].mp4 Ѓ�у�дву�сили\ Ѓ�енееру�ву�у�в\ \[198\].mp4 Ѓ�озстру�лу�в\ вату�\ \[179\].mp4 Ѓ�у�сну�\ йу�ла\ на\ киу�в\ \[202\].mp4 new
+: 1796630931:0;ls
+: 1796630933:0;cd new
+: 1796630933:0;ls
+: 1796630934:0;mpv *
+: 1796631176:0;cd new
+: 1796631177:0;yt-dlp https://t.me/logovoalekseianavalnogo/171
+: 1796631238:0;yt-dlp https://t.me/logovoalekseianavalnogo/175
+: 1796631278:0;yt-dlp https://t.me/logovoalekseianavalnogo/176
+: 1796631436:0;yt-dlp https://t.me/logovoalekseianavalnogo/101
+: 1796631484:0;yt-dlp https://t.me/logovoalekseianavalnogo/91
+: 1796631490:0;mpv �������\ Ѓ�ану�ка\ забу�в\ де\ живе\ \[91\].mp4
+: 1796631582:0;yt-dlp https://t.me/logovoalekseianavalnogo/86
+: 1796631616:0;yt-dlp https://t.me/logovoalekseianavalnogo/78
+: 1796631819:0;mpv *
+: 1796632295:0;cd new
+: 1796632298:0;yt-dlp https://t.me/logovoalekseianavalnogo/456
+: 1796632312:0;ls
+: 1796632425:0;cd
+: 1796632433:0;mv new/* Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796632434:0;ls
+: 1796632516:0;rmdir *
+: 1796632529:0;sudo pacman -S xwayland-satellite
+: 1796632536:0;xwayland-satellite\
+
+: 1796632548:0;micro .config/niri/autostart.kdl
+: 1796632582:0;btop
+: 1796632600:0;xwayland-satellite
+: 1796632602:0;cd Downloads
+: 1796632603:0;ls
+: 1796632607:0;chmod +X albion-online-setup
+: 1796632609:0;chmod +x albion-online-setup
+: 1796632610:0;./albion-online-setup
+: 1796632646:0;c
+: 1796632648:0;cd
+: 1796632650:0;rm -rf Downloads
+: 1796632652:0;./albiononline/Albion-Online
+: 1796632662:0;micro .config/niri/config.kdl
+: 1796632684:0;./albiononline/Albion-Online
+: 1796632696:0;echo $DISPLAY   # у�осу� на ку�талт :0
+: 1796632699:0;micro .config/niri/config.kdl
+: 1796632755:0;DISPLAY ":0" ./
+: 1796632757:0;DISPLAY ":0" ./albiononline/Albion-Online
+: 1796632771:0;fastfetch 
+: 1796632773:0;ll
+: 1796632774:0;l
+: 1796632792:0;rm -rf .gnome .kde .cache 
+: 1796634496:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+
+: 1796622560:12293;niri --session
+: 1796634855:0;niri --session
+: 1796634866:0;ls
+: 1796634867:0;./albiononline/Albion-Online
+: 1796635720:0;micro .config/niri/config.kdl
+: 1796635722:0;micro .config/niri/binds.kdl
+: 1796635920:0;ls
+: 1796636254:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+
+: 1796637829:0;iwctl
+: 1796638078:0;rm -rf .cache .local/share/applications
+: 1796638112:0;fastfetch 
+: 1796638616:0;sudo pacman -S thermald && sudo systemctl enable --now thermald\
+
+: 1796638877:0;cp -r Lunatik/04_Projects/sound/* .config
+: 1796638905:0;reboot
+: 1796638947:0;btop
+: 1796638953:0;niri --session
+: 1796638978:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm
+: 1796638988:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+
+: 1796638989:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm
+: 1796639005:0;sudo pacman -S alsamixer
+: 1796639013:0;sudo pacman -S alsa-utils
+: 1796639023:0;alsamixer
+: 1796639042:0;sudo alsactl store
+: 1796639046:0;reboot
+: 1796639093:0;alsamixer
+: 1796639104:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+
+: 1796639108:0;niri --session
+: 1796639112:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm
+: 1796639735:0;ls
+: 1796639737:0;l
+: 1796639804:0;btop
+: 1796639845:0;fastfetch 
+: 1796639847:0;clear
+: 1796639849:0;l
+: 1796639850:0;clear
+: 1796639853:0;arecord
+: 1796639856:0;arecord -l
+: 1796639927:0;fastfetch 
+: 1796639930:0;pacman -Qqt > pkg
+: 1796639932:0;cat p
+: 1796639935:0;cat pkg
+: 1796639954:0;echo "options snd_hda_intel power_save=0" | sudo tee /etc/modprobe.d/audio.conf
+: 1796639987:0;mkdir -p ~/.config/wireplumber/wireplumber.conf.d\
+cat > ~/.config/wireplumber/wireplumber.conf.d/51-disable-suspend.conf <<EOF\
+monitor.alsa.rules = [\
+  {\
+    matches = [ { node.name = "~alsa_input.*" }, { node.name = "~alsa_output.*" } ]\
+    actions = { update-props = { session.suspend-timeout-seconds = 0 } }\
+  }\
+]\
+EOF
+: 1796639992:0;wpctl status
+: 1796640051:0;pacman -Q alsa-ucm-conf sof-firmware\
+pactl list cards | grep -iE "name:|profile|active|port" | head -40
+: 1796640069:0;dmesg | grep -iE "sof|es8336|ucm|dmic"\
+alsaucm -c sof-essx8336 list _verbs
+: 1796640082:0;alsaucm -c sof-essx8336 list _verbs\
+ls /usr/share/alsa/ucm2/conf.d/ | grep -i -E "sof|essx"\
+journalctl --user -b -u wireplumber | grep -iE "ucm|acp|alsa" | tail -30\
+dmesg | grep -iE "sof|es8336|dmic|topolog"
+: 1796640088:0;pactl list cards short\
+pactl list cards | grep -A12 "Profiles:"
+: 1796640157:0;clear
+: 1796640157:0;sudo dmesg | grep -iE "sof|es8336|dmic|topolog"\
+alsaucm -c sof-essx8336 set _verb HiFi list _devices\
+aplay -l; arecord -l\
+cat /proc/asound/cards\
+ls /usr/lib/firmware/intel/sof-tplg/ | grep -i essx
+: 1796640197:0;amixer -c 0 controls | grep -iE "mono|dac|mic|adc"\
+grep -rn "DAC Mono Mix" /usr/share/alsa/ucm2/Intel/sof-essx8336/
+: 1796640203:0;sudo sed -i.bak "/DAC Mono Mix Switch/s/^/#/" /usr/share/alsa/ucm2/Intel/sof-essx8336/ФЃ�Ѓ�Ѓ�.conf\
+alsaucm -c sof-essx8336 set _verb HiFi list _devices
+: 1796640211:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+wpctl status
+: 1796640259:0;clear
+: 1796640260:0;wpctl status
+: 1796640263:0;systemctl --user status wireplumber --no-pager\
+journalctl --user -b -u wireplumber | tail -20
+: 1796640266:0;rm ~/.config/wireplumber/wireplumber.conf.d/51-disable-suspend.conf\
+systemctl --user restart wireplumber pipewire pipewire-pulse\
+sleep 5\
+wpctl status
+: 1796640280:0;sudo sed -i.bak "/DAC Mono Mix Switch/s/^/#/" /usr/share/alsa/ucm2/Intel/sof-essx8336/HiFi.conf\
+alsaucm -c sof-essx8336 set _verb HiFi list _devices
+: 1796640316:0;clear
+: 1796640316:0;systemctl --user restart wireplumber pipewire pipewire-pulse\
+sleep 5\
+wpctl status
+: 1796640348:0;clear
+: 1796640349:0;mkdir -p ~/.config/wireplumber/wireplumber.conf.d\
+cat > ~/.config/wireplumber/wireplumber.conf.d/51-disable-suspend.conf <<EOF\
+monitor.alsa.rules = [\
+  {\
+    matches = [ { node.name = "~alsa_input.*" }, { node.name = "~alsa_output.*" } ]\
+    actions = { update-props = { session.suspend-timeout-seconds = 0 } }\
+  }\
+]\
+EOF
+: 1796640362:0;arecord -f cd -d 5 test.wav && aplay test.wav
+: 1796640386:0;wpctl
+: 1796640392:0;wpctl status
+: 1796640416:0;clear
+: 1796640416:0;pactl list sinks | grep -E "Name:|Active Port|output-"
+: 1796640441:0;clear
+: 1796640442:0;pactl list sinks | grep -A30 "Headphones__sink" | grep -iE "ports:|output-|Speaker|Headphones|availab"
+: 1796640445:0;pactl set-sink-port alsa_output.pci-0000_00_1f.3-platform-sof-essx8336.HiFi__Headphones__sink "[Out] Speaker"
+: 1796640494:0;clear
+: 1796640512:0;cat > ~/fix-audio.sh <<'EOF'\
+#!/usr/bin/env bash\
+# Фикс микроу�она ES8336 (sof-essx8336): UCM HiFi падает на несу�у�еству�у�у�ем контроле\
+set -e\
+\
+UCM=/usr/share/alsa/ucm2/Intel/sof-essx8336/HiFi.conf\
+\
+# 1. Ѓ�акомментировату� биту�й cset в UCM (повторну�й запу�ск безопасен)\
+if grep -qE '^[^#]*DAC Mono Mix Switch' "$UCM"; then\
+  sudo cp -n "$UCM" "$UCM.bak"\
+  sudo sed -i '/^[^#]*DAC Mono Mix Switch/s/^/#/' "$UCM"\
+  echo "UCM пропату�ен"\
+else\
+  echo "UCM у�же пропату�ен"\
+fi\
+\
+# 2. WirePlumber: не у�су�плу�ту� ау�дио-ноду� (против у�ипениу�/тиу�ину� после mute)\
+mkdir -p ~/.config/wireplumber/wireplumber.conf.d\
+cat > ~/.config/wireplumber/wireplumber.conf.d/51-disable-suspend.conf <<'CONF'\
+monitor.alsa.rules = [\
+  {\
+    matches = [ { node.name = "~alsa_input.*" }, { node.name = "~alsa_output.*" } ]\
+    actions = { update-props = { session.suspend-timeout-seconds = 0 } }\
+  }\
+]\
+CONF\
+\
+# 3. Pacman-у�у�к: повтору�ту� пату� после каждого обновлениу� alsa-ucm-conf\
+sudo mkdir -p /etc/pacman.d/hooks\
+sudo tee /etc/pacman.d/hooks/ucm-essx8336-fix.hook >/dev/null <<'HOOK'\
+[Trigger]\
+Operation = Install\
+Operation = Upgrade\
+Type = Package\
+Target = alsa-ucm-conf\
+\
+[Action]\
+Description = Patching ES8336 UCM (DAC Mono Mix Switch)\
+When = PostTransaction\
+Exec = /usr/bin/sed -i '/^[^#]*DAC Mono Mix Switch/s/^/#/' /usr/share/alsa/ucm2/Intel/sof-essx8336/HiFi.conf\
+HOOK\
+\
+# 4. Ѓ�ерезапу�ск зву�кового стека и проверка\
+systemctl --user restart wireplumber pipewire pipewire-pulse\
+sleep 5\
+wpctl status | grep -A4 "Sources:"\
+EOF\
+chmod +x ~/fix-audio.sh
+: 1796640514:0;cat fix-audio.sh
+: 1796640516:0;clear
+: 1796640517:0;cat fix-audio.sh
+: 1796640523:0;alsamixer
+: 1796640550:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm
+: 1796640556:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796640586:0;ls
+: 1796640592:0;mv fix-audio.sh Lunatik/04_Projects/sound
+: 1796640592:0;ls
+: 1796640595:0;rm pkg test.wav
+: 1796641080:0;l .config
+: 1796641081:0;cd .config
+: 1796641082:0;ls
+: 1796641085:0;cd wireplumber
+: 1796641086:0;l
+: 1796641088:0;cd wireplumber.conf.d
+: 1796641088:0;l
+: 1796641096:0;cd ../../ucm2
+: 1796641097:0;ls
+: 1796641098:0;clear
+: 1796641098:0;ls
+: 1796641103:0;cd ..
+: 1796641103:0;ls
+: 1796641104:0;cd
+: 1796641105:0;ls
+: 1796641112:0;cd Lunatik/04_Projects/sound
+: 1796641112:0;ls
+: 1796641115:0;rm -rf ucm2 wireplumber 
+: 1796641123:0;cp -r ~/.config/ucm2 ~/.config/wireplumber .
+: 1796641124:0;ls
+: 1796641125:0;cat fix-audio.sh
+: 1796641230:0;clear
+: 1796641268:0;arecord -l
+: 1796641401:0;ls
+: 1796641401:0;clear
+: 1796641402:0;ls
+: 1796641406:0;cd Lunatik/04_Projects/sound
+: 1796641407:0;l
+: 1796641409:0;clear
+: 1796641409:0;ls
+: 1796641412:0;cd ..
+: 1796641436:0;tar -czvf sound-es-8336-fix sound
+: 1796641437:0;ls
+: 1796641442:0;du -sh sound-es-8336-fix
+: 1796641444:0;rm sound-es-8336-fix
+: 1796641448:0;tar -czvf sound-es-8336-fix.tar sound
+: 1796641448:0;ls
+: 1796641449:0;clear
+: 1796641450:0;ls
+: 1796641453:0;du -sh sound-es-8336-fix.tar
+: 1796641551:0;ls
+: 1796642046:0;reboot
+: 1796642077:0;mpv
+: 1796642080:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796642088:0;niri --session
+: 1796642106:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796642315:0;./albiononline/Albion-Online
+: 1796660082:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796660108:0;niri --session
+: 1796660115:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796660121:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/*
+: 1796660127:0;./albiononline/Albion-Online
+: 1796660173:2;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/Twitch＃�\ mellstroy\ Ѓ�анеу�\ \ \ \#мем\ \#жиза\ \[DgGNwhZhKhE\].webm -loop
+: 1796660182:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop --no-vid
+: 1796664017:0;fastfetch 
+: 1796664032:0;cat .config/niri/binds.kdl
+: 1796664048:0;brightnessctl 1%-
+: 1796664051:0;brightnessctl set 1%-
+: 1796664057:0;brightnessctl set 1%+
+: 1796664109:0;sudo tlp power-saver
+: 1796665986:34;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop --no-vid
+: 1796666022:0;niri --session
+: 1796666028:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop --no-vid
+: 1796666274:0;clear
+: 1796666275:0;cmus
+: 1796666322:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796666323:0;ls
+: 1796666324:0;clear
+: 1796666343:0;rm �������\ Ѓ�нтиZet\ кау�ап\ су�дау�\ на\ бу�тилку�.Ѓ�у�мау�те\ йому�\ у�е\ подобау�ту�су�＃�\ \[101\].mp4
+: 1796666350:0;mpv *
+: 1796666376:0;ls
+: 1796666380:0;mv *.mp4 Fidi-midi
+: 1796666381:0;cd Fidi-midi
+: 1796666382:0;clear
+: 1796666383:0;mpv *
+: 1796666396:0;l
+: 1796666400:0;mpv *.mp4
+: 1796666821:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796666823:0;cd Fidi-midi
+: 1796666825:0;yt-dlp https://www.youtube.com/watch\?v\=lD4Nqa4_oXY
+: 1796667149:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796667156:0;mkdir 3obsh
+: 1796667158:0;cd 3obsh
+: 1796667160:0;yt-dlp https://www.youtube.com/watch\?v\=kjAZTzzxG-4
+: 1796667212:0;yt-dlp https://www.youtube.com/watch\?v\=U7ESsHdN-uA
+: 1796668674:0;ls
+: 1796668680:0;rmdir *
+: 1796668680:0;ls
+: 1796668686:0;rm -rf cd Downloads
+: 1796668686:0;s
+: 1796668688:0;l
+: 1796668690:0;cd
+: 1796668690:0;clear
+: 1796668691:0;l
+: 1796668699:0;cd Lunatik/04_Projects/Rpomodro
+: 1796668699:0;ls
+: 1796668700:0;clear
+: 1796668702:0;rm -rf .git
+: 1796668703:0;l
+: 1796668709:0;./albiononline/Albion-Online
+: 1796669012:0;sudo tlp balanced
+: 1796671382:0;cat Lunatik/04_Projects/sound/fix-audio.sh
+: 1796671802:0;ls /usr/share/alsa/ucm2/Intel/sof-essx8336/HiFi.conf
+: 1796671808:0;cat /usr/share/alsa/ucm2/Intel/sof-essx8336/HiFi.conf
+: 1796672139:0;l
+: 1796672140:0;clear
+: 1796672141:0;ls
+: 1796672151:0;rm -rf Pictures .cache .pki 
+: 1796672153:0;clear
+: 1796672155:0;git clone https://github.com/bitterhalt/dotfiles
+: 1796672158:0;cd dotfiles
+: 1796672159:0;l
+: 1796672161:0;rm -rf .git
+: 1796672164:0;cd core
+: 1796672164:0;ls
+: 1796672165:0;l
+: 1796672168:0;cd .config
+: 1796672169:0;ls
+: 1796672171:0;clear
+: 1796672174:0;mv quickshell ~/.config
+: 1796672182:0;sudo pacman -S quickshell
+: 1796672198:0;clear
+: 1796672210:0;quickshell
+: 1796672279:0;ls
+: 1796672283:0;cd dotfiles
+: 1796672283:0;ls
+: 1796672284:0;clear
+: 1796672287:0;ls *
+: 1796672289:0;cd core
+: 1796672290:0;l
+: 1796672291:0;cd .config
+: 1796672292:0;ls
+: 1796672294:0;clear
+: 1796672294:0;ls
+: 1796672296:0;cd niri
+: 1796672297:0;ls
+: 1796672298:0;clear
+: 1796672298:0;ls
+: 1796672304:0;cat colors.kdl
+: 1796672313:0;cat workspaces.kdl
+: 1796672321:0;cat outputs.kdl
+: 1796672323:0;clear
+: 1796672326:0;cat startup.kdl
+: 1796672332:0;ls
+: 1796672366:0;cd ../../../apps
+: 1796672367:0;ls
+: 1796672368:0;l
+: 1796672370:0;cd .config
+: 1796672370:0;ls
+: 1796672371:0;clear
+: 1796672372:0;ls
+: 1796672402:0;cd
+: 1796672405:0;rm -rf dotfiles 
+: 1796672703:0;cd
+: 1796672708:0;fastfetch 
+: 1796672722:0;pacman -Qqt > pkg
+: 1796672724:0;cat pkg
+: 1796672822:0;sudo pacman -S wofi
+: 1796672860:0;l
+: 1796672873:0;cd .config
+: 1796672873:0;ls
+: 1796673044:0;cd .config/niri
+: 1796673045:0;ls
+: 1796673046:0;cd scripts
+: 1796673047:0;ls
+: 1796673049:0;chmod +x randomWallpaper.sh
+: 1796673055:0;~/.config/niri/scripts/randomWallpaper.sh
+: 1796673389:0;sudo pacman -S papirus-icon-theme
+: 1796673454:0;~/.config/niri/scripts/randomWallpaper.sh
+: 1796673475:0;sudo pacman -Rns rustup 
+: 1796673502:0;rm -rf .rustup .cache .cargo Downloads pkg Lunatik/04_Projects/Rpomodro/*
+: 1796673517:0;clear
+: 1796673527:0;rm -rf quickshell 
+: 1796673531:0;sudo pacman -Rns quickshell
+: 1796673556:0;fuzzel --dmenu
+: 1796673598:0;micro niri/scripts/wallpaperPicker.sh
+: 1796673602:0;fuzzel --dmenu
+: 1796673612:0;chmod +x niri/scripts/wallpaperPicker.sh
+: 1796673617:0;fuzzel --dmenu
+: 1796673682:0;micro .config/niri/scripts/wallpaperPicker.sh
+: 1796673692:0;~/.config/niri/scripts/wallpaperpicker.sh
+: 1796673703:0;chmod +x .config/niri/scripts/wallpaperPicker.sh
+: 1796673713:0;~/.config/niri/scripts/wallpaperPicker.sh 
+: 1796673734:0;clear
+: 1796673758:0;fuzzel --dmenu
+: 1796673764:0;fuzzel --anchor
+: 1796673772:0;~/.config/niri/scripts/wallpaperPicker.sh 
+: 1796710120:0;niri --session
+: 1796712657:0;д
+: 1796712658:0;l
+: 1796712660:0;clear
+: 1796712661:0;ls
+: 1796712677:0;fuzzel --dmenu
+: 1796712685:0;cd .config/niri/scripts
+: 1796712685:0;ls
+: 1796712688:0;./wallpaperPicker.sh
+: 1796712693:0;./randomWallpaper.sh
+: 1796712696:0;clear
+: 1796712696:0;ls
+: 1796712699:0;cd ..
+: 1796712700:0;ls
+: 1796712729:0;btop
+: 1796716090:0;./albiononline/Albion-Online
+: 1796720911:0;cd Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack
+: 1796720914:0;yt-dlp https://www.youtube.com/shorts/tiz8jfDrKMM
+: 1796720930:0;yt-dlp https://www.youtube.com/shorts/H-1q7tHE3hM
+: 1796721110:0;yt-dlp https://www.youtube.com/shorts/OHPzSgfDLoU
+: 1796721172:0;./albiononline/Albion-Online
+: 1796727461:0;sudo pacman -Syu\
+sudo pacman -S labwc river-classic
+: 1796727496:0;clear
+: 1796727532:0;mkdir -p ~/.config/labwc\
+micro ~/.config/labwc/rc.xml
+: 1796727553:0;mkdir -p ~/.config/river\
+micro ~/.config/river/init
+: 1796727571:0;chmod +x ~/.config/river/init
+: 1796727589:0;btop
+: 1796727597:0;rive
+: 1796727601:0;river
+: 1796727612:0;clear
+: 1796727613:0;l
+: 1796727619:0;kill 23187
+: 1796727623:0;labwc
+: 1796727641:0;micro .config/labwc/rc.xml
+: 1796727651:0;niri --session
+: 1796727657:0;reboot
+: 1796727685:0;niri --session
+: 1796727763:0;micro .config/river/init
+: 1796727835:0;river
+: 1796727857:0;micro .config/labwc/rc.xml
+: 1796727877:0;labwc --reconfigure
+: 1796727887:0;labwc
+: 1796727903:0;kill 1936
+: 1796727907:0;sudo pacman -Rns labwc
+: 1796727912:0;clear
+: 1796727913:0;river
+: 1796727924:0;micro .config/river/init
+: 1796727942:0;kill 2105
+: 1796727945:0;river
+: 1796727987:0;micro ~/.config/river/init
+: 1796728042:0;kill 2105
+: 1796728044:0;kill 1936
+: 1796728049:0;kill 2251
+: 1796728049:0;river
+: 1796728056:0;micro ~/.config/river/init
+: 1796728066:0;kill river
+: 1796728068:0;kill 2692
+: 1796728069:0;river
+: 1796728074:0;micro ~/.config/river/init
+: 1796728080:0;kill 2692
+: 1796728083:0;kill 2843
+: 1796728084:0;river
+: 1796728089:0;run-help D
+: 1796728096:0;clear
+: 1796728101:0;micro ~/.config/river/init
+: 1796728139:0;waybar
+: 1796728142:0;awww img ign_nordic_triangle.png 
+: 1796728145:0;awww-daemon
+: 1796728158:0;micro ~/.config/river/init
+: 1796728188:0;kill river
+: 1796728190:0;kill 2963
+: 1796728191:0;river
+: 1796728197:0;micro ~/.config/river/init
+: 1796728230:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop --no-vid
+: 1796728238:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop 
+: 1796729009:0;cd Lunatik/03_Archive/Data\ Set\ 2/
+: 1796729010:0;ls
+: 1796729010:0;clear
+: 1796729011:0;ls
+: 1796729015:0;mv vanilla-plus-1.0.0.jar Mod-minecraft-1.16.5
+: 1796729016:0;ls
+: 1796729017:0;cd dwm-Gruvbox
+: 1796729018:0;ls
+: 1796729020:0;clear
+: 1796729116:0;ls
+: 1796729141:0;fastfetch 
+: 1796729650:0;sudo pacman -S sway swayidle swaylock 
+: 1796729676:0;cp Lunatik/03_Archive/Data\ Set\ 2/sway/sway ~/.config
+: 1796729681:0;ls ~/.config
+: 1796729689:0;cp -r Lunatik/03_Archive/Data\ Set\ 2/sway/sway ~/.config
+: 1796729692:0;sway
+: 1796729710:0;ls
+: 1796729716:0;btop
+: 1796729740:0;rmdir Downloads
+: 1796729745:0;rm -rf Downloads Pictures 
+: 1796729748:0;awww-daemon
+: 1796729764:0;kill 6436
+: 1796731465:0;sudo pacman -S --needed \\
+    base-devel \\
+    git \\
+    gcc \\
+    gdb \\
+    make \\
+    pkgconf \\
+    libx11 \\
+    libxcomposite \\
+    libxdamage \\
+    libxrender \\
+    libxrandr \\
+    cairo \\
+    pango \\
+    xorg-server-xephyr \\
+    xorg-xprop \\
+    xorg-xwininfo \\
+    xorg-xrandr
+: 1796731527:0;git init
+: 1796731529:0;clear
+: 1796731553:0;[200~gcc main.c -o test-x11 -lX11~
+: 1796731554:0;clear
+: 1796731566:0;gcc main.c -o test-x11 -lX11
+: 1796731568:0;clear
+: 1796731569:0;ls
+: 1796731570:0;./test-x11 
+: 1796732287:0;ls
+: 1796732292:0;cd Lunatik/04_Projects/slaywm
+: 1796732293:0;l
+: 1796732295:0;./test-x11
+: 1796732360:0;ls
+: 1796732366:0;git clone https://github.com/mackstann/tinywm
+: 1796732416:0;git clone https://git.suckless.org/dwm
+: 1796732419:0;clear
+: 1796732423:0;l
+: 1796732426:0;clear
+: 1796732427:0;ls
+: 1796732430:0;cd dwm
+: 1796732431:0;ls
+: 1796732448:0;rm dwm.png README LICENSE
+: 1796732448:0;clear
+: 1796732457:0;cat config.mk
+: 1796732460:0;clear
+: 1796732462:0;cat drw.c
+: 1796732466:0;clear
+: 1796732469:0;cat dwm.1
+: 1796732475:0;clear
+: 1796732479:0;cat util.c
+: 1796732633:0;cd tinywm
+: 1796732634:0;make
+: 1796732637:0;./tinywm
+: 1796732645:0;./tinywm foot
+: 1796732704:0;Xephyr :1 -screen 1280x800 &
+: 1796732807:0;sudo pacman -S xterm
+: 1796732819:0;./Lunatik/04_Projects/slaywm/tinywm/tinywm
+: 1796732856:0;sudo pacman -S xorg-server xorg-xinit
+: 1796732887:0;micro .xinitrc
+: 1796732897:0;startx
+: 1796733099:0;kill 14943
+: 1796733103:0;clear
+: 1796733110:0;micro .xinitrc
+: 1796733127:0;startx
+: 1796733141:0;kill 15647
+: 1796733149:0;kill 15667
+: 1796733151:0;micro .xinitrc
+: 1796733164:0;startx
+: 1796733177:0;fastfetch 
+: 1796733191:0;clear
+: 1796733207:0;kill 15944
+: 1796734077:0;micro util.c
+: 1796734081:0;gcc util.c
+: 1796734082:0;./a.out
+: 1796734091:0;micro util.c
+: 1796734158:0;gcc util.c
+: 1796734160:0;micro util.c
+: 1796734166:0;gcc util.c
+: 1796734168:0;micro util.c
+: 1796734183:0;gcc util.c
+: 1796734185:0;micro util.c
+: 1796734196:0;gcc util.c
+: 1796734198:0;micro util.c
+: 1796734307:0;gcc util.c
+: 1796734311:0;micro util.c
+: 1796734333:0;gcc util.c
+: 1796734337:0;micro util.c
+: 1796734372:0;gcc util.c
+: 1796734373:0;./a.out
+: 1796734376:0;./a.out capy
+: 1796734379:0;./a.out xterm
+: 1796734384:0;micro util.c
+: 1796734386:0;l
+: 1796734389:0;rm a.out
+: 1796734389:0;l
+: 1796734396:0;mv util.c Lunatik/04_Projects/slaywm
+: 1796736893:0;./albiononline/Albion-Online
+: 1796736919:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine
+: 1796736919:0;ls
+: 1796736921:0;cd Fidi-midi
+: 1796736921:0;ls
+: 1796736926:0;mkdir pictures
+: 1796736934:0;mv Screenshot\ 2026-12-05\ at\ 17-53-39\ Ѓ�Ѓ�ХЃ�Ѓ�\ Ѓ�Ѓ�Ѓ�Ѓ�ЯЃ�Ѓ�\ ⃼��\  �\ Telegram.png Screenshot\ 2026-12-05\ at\ 17-54-56\ ꃱ����������������������������\ ������������Z������������������\ ��������������������ꃱ�\  �\ Telegram.png Screenshot\ 2026-12-05\ at\ 17-56-18\ Ukrainian\ soldiers\ pose\ with\ Russian\ soldier �s\ skull\  �\ GoreCenter.png Screenshot\ 2026-12-05\ at\ 17-56-27\ ꃱ����������������������������\ ������������Z������������������\ ��������������������ꃱ�\  �\ Telegram.png pictures
+: 1796736938:0;mkdir videos
+: 1796736944:0;mv *.webm videos
+: 1796736945:0;ls
+: 1796736950:0;mv b6fd69263a.mp4 c8a5f0164b.mp4 The\ best\ dance\ in\ Russia\ \[78\].mp4 Ѓ�оу�\ за\ Ѓ�онеу�у�кий\ аеропорт\ йу�ли\ 242\ дну�\ \[190\].mp4 �������\ Ѓ�ану�ка\ забу�в\ де\ живе\ \[91\].mp4 в\ Ѓ�амаре\ неизвестну�й\ благодеу�телу�\ у�бил\ инженера\ Ѓ�ндреу�\ Ѓ�исарева,\ котору�й\ проектировал\ двигатели\ длу�\ самолу�тов\ Ѓ�у�-95Ѓ�Ѓ�\ и\ Ѓ�у�-22M3.\ \[363\].mp4 Ѓ�ду�т\ про\ Ѓ�Ѓ�Ѓ�Ѓ�\ \[212\].mp4 Ѓ�ау�ист\ Ѓ�онбасу�\ ву�д\ вати\ \[176\].mp4 Ѓ�ниу�у�ванну�\ Zeтну�ков������\ \[175\].mp4 Ѓ�адри\ у�к\ ру�скиу�\ ебу�ту�\ \[86\].mp4 Ѓ�еймову�рна\ робота\ ву�д\ снайпера\ Ѓ�Ѓ�Ѓ�.\ \[204\].mp4 Ѓ�у�дву�сили\ Ѓ�енееру�ву�у�в\ \[198\].mp4 Ѓ�озваги\ в\ Ѓ�Ѓ�Ѓ�\ \[171\].mp4 Ѓ�озстру�лу�в\ вату�\ \[179\].mp4 Ѓ�у�сну�\ йу�ла\ на\ киу�в\ \[202\].mp4 Ѓ�ергей\ Ѓ�акаренко\ Эдит\ \ \(знау�\ у�у�йну�\ полу�у�иласу�\)\ \#trd\ \#у�идимиди\ \#трд\ \#н...\ \[7713593242842893575\].mp4 Эдит\ легенде\ \#сергу�ймакаренко\ \#макаренко\ \#у�идимиди\ \[7702218564102655253\].mp4 videos
+: 1796736951:0;ls
+: 1796736953:0;imv image.jpg
+: 1796736958:0;mv image.jpg pictures
+: 1796736958:0;cd videos
+: 1796736960:0;mpv *
+: 1796737832:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi
+: 1796737834:0;cd videos
+: 1796737834:0;ls
+: 1796739520:0;./albiononline/Albion-Online
+: 1796739561:0;rm -rf albiononline .cache .local .pki 
+: 1796739569:0;ls
+: 1796739571:0;l
+: 1796739577:0;rm -rf Pictures
+: 1796739584:0;rm -rf .local .cache 
+: 1796739589:0;ls
+: 1796739591:0;fastfetch 
+: 1796739605:0;ls
+: 1796739605:0;clear
+: 1796739606:0;l
+: 1796739896:0;sway
+: 1796739900:0;ls
+: 1796739906:0;sway
+: 1796739911:0;clear
+: 1796739916:0;fastfetch 
+: 1796739931:0;cd Lunatik
+: 1796739932:0;ls
+: 1796739937:0;cd 03_Archive/Data\ Set\ 2/dwm-Gruvbox
+: 1796739938:0;clera
+: 1796739939:0;clear
+: 1796739940:0;ls *
+: 1796739946:0;cd configs
+: 1796739946:0;l
+: 1796739948:0;cd .config
+: 1796739949:0;ls
+: 1796739957:0;cat picom/picom.conf 
+: 1796739970:0;clear
+: 1796739971:0;ls
+: 1796739973:0;cd ..
+: 1796739973:0;ls
+: 1796739976:0;l
+: 1796739977:0;cat .xsession
+: 1796739983:0;cat install.sh
+: 1796739985:0;cd ../grub
+: 1796739986:0;ls
+: 1796739989:0;cd ../software
+: 1796739989:0;ls
+: 1796739992:0;cat packages.txt
+: 1796740013:0;ls *
+: 1796740016:0;cd software_files
+: 1796740016:0;ls
+: 1796740017:0;./bonsai.sh
+: 1796740021:0;./pipes.sh
+: 1796740023:0;btop
+: 1796740034:0;awww-daemon
+: 1796740054:0;cd .config/niri
+: 1796740055:0;ls
+: 1796740058:0;cd scripts
+: 1796740058:0;ls
+: 1796740060:0;./wallpaperPicker.sh
+: 1796740074:0;ls
+: 1796740076:0;cd ../software_files
+: 1796740077:0;ls
+: 1796740079:0;cd ..
+: 1796740080:0;ls
+: 1796740083:0;cd ../suckless
+: 1796740084:0;ls
+: 1796740089:0;cd ../wallpapers
+: 1796740090:0;ls
+: 1796740091:0;imv *
+: 1796740098:0;cd ..
+: 1796740098:0;ls
+: 1796740102:0;cd ../dwm-Gruvbox
+: 1796740103:0;ls
+: 1796740109:0;cd ../bspwm-Gruvbox
+: 1796740109:0;ls
+: 1796740112:0;l
+: 1796740114:0;cd .config
+: 1796740115:0;ls
+: 1796740117:0;cd ..
+: 1796740118:0;ls
+: 1796740120:0;cd ..
+: 1796740122:0;mkdir Linux
+: 1796740135:0;mv bspwm-Gruvbox dwm-Gruvbox Hyprland-Gruvbox sway Linux
+: 1796740136:0;ls
+: 1796740137:0;clear
+: 1796740137:0;ls
+: 1796740139:0;cd Linux
+: 1796740139:0;ls
+: 1796740141:0;cd dwm-Gruvbox
+: 1796740142:0;ls
+: 1796740143:0;cd ..
+: 1796740145:0;ls
+: 1796740148:0;cp -r dwm-Gruvbox ~/
+: 1796740149:0;cd
+: 1796740150:0;cd dwm-Gruvbox
+: 1796740150:0;ls
+: 1796740155:0;cd software
+: 1796740155:0;ls
+: 1796740160:0;cat packages.txt
+: 1796740184:0;awww-daemon
+: 1796740214:0;cat packages.txt
+: 1796740230:0;sudo pacman -S xwallpaper
+: 1796740237:0;sudo pacman -Suy xwallpaper
+: 1796740243:0;sudo pacman -S xwallpaper
+: 1796740253:0;ls
+: 1796740260:0;cd ../suckless
+: 1796740260:0;ls
+: 1796740261:0;./compileAll.sh
+: 1796740277:0;kill 26578
+: 1796740279:0;clear
+: 1796740280:0;cat .x
+: 1796740281:0;cat .xinitrc
+: 1796740290:0;cp .xinitrc .xinitrc1
+: 1796740302:0;echo "exec dwm" > .xinitrc
+: 1796740311:0;statrtx
+: 1796740316:0;startx
+: 1796740347:0;sudo pacman -S xwallpaper
+: 1796740355:0;clear
+: 1796740371:0;fastfetch 
+: 1796740387:0;slstatus
+: 1796740422:0;micro dwm-Gruvbox/suckless/slstatus/config.def.h
+: 1796740436:0;micro dwm-Gruvbox/suckless/dwm/config.h
+: 1796740466:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi
+: 1796740469:0;cd videos
+: 1796740471:0;mpv *
+: 1796740486:0;slstatus
+: 1796740513:0;sudo pacman -Suy
+: 1796740581:0;btop
+: 1796740601:0;fastfetch 
+: 1796740793:0;kill 29581
+: 1796740795:0;sway
+: 1796740814:0;rm -rf dwm-Gruvbox .cache .local .xinitrc 
+: 1796740823:0;mv .xinitrc1 .xinitrc 
+: 1796740832:0;cp Lunatik/03_Archive/Data\ Set\ 3/games/people_playground.tar.gz .
+: 1796740836:0;tar -xf people_playground.tar.gz
+: 1796740842:0;cd people_playground
+: 1796740842:0;ls
+: 1796740843:0;clear
+: 1796740847:0;chmod +x People\ Playground.x86_64
+: 1796740848:0;./People\ Playground.x86_64
+: 1796741850:0;btop
+: 1796742263:0;kill 51100
+: 1796742264:0;niri --session
+: 1796742277:0;cd people_playground
+: 1796742280:0;./People\ Playground.x86_64
+: 1796746479:0;ls
+: 1796746484:0;cd people_playground/
+: 1796746485:0;ls
+: 1796746487:0;./People\ Playground.x86_64
+: 1796749518:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi/videos
+: 1796749519:0;mpv *
+: 1796749528:0;rm 10\ Dead\ Russian\ Soldiers\ ｃ�\ Dead\ Russian\ soldiers\ Ukraine\ ｃ�\ Dead\ Russian\ soldiers\ in\ Ukraine\ \[SNbVOfF5mGk\].webm
+: 1796749529:0;mpv *
+: 1796749627:0;sudo pacman -Rns xterm
+: 1796749642:0;sudo pacman -Rns papirus-icon-theme
+: 1796749675:0;sudo pacman -S wlr-randr
+: 1796749799:0;xrandr\
+
+: 1796749828:0;niri msg output eDP-1 custom-mode 1920x1080@40\
+
+: 1796749831:0;btop
+: 1796749866:0;micro .config/niri/env.kdl
+: 1796749928:0;mv b6fd69263a.mp4
+: 1796749930:0;mpv b6fd69263a.mp4
+: 1796749932:0;mpv c8a5f0164b.mp4
+: 1796749935:0;mpv The\ best\ dance\ in\ Russia\ \[78\].mp4
+: 1796749950:0;mpv Ѓ�ау�ист\ Ѓ�онбасу�\ ву�д\ вати\ \[176\].mp4
+: 1796749959:0;mpv Эдит\ легенде\ \#сергу�ймакаренко\ \#макаренко\ \#у�идимиди\ \[7702218564102655253\].mp4
+: 1796749975:0;mpv *
+: 1796749994:0;mv Ѓ�оу�\ за\ Ѓ�онеу�у�кий\ аеропорт\ йу�ли\ 242\ дну�\ \[190\].mp4 ../../Edits
+: 1796749995:0;ls
+: 1796750009:0;mpv *
+: 1796750039:0;mv Ѓ�у�пис\ Ѓ�ру�беу�кой\ -\ Ѓ�оину�\ Ѓ�вета.\ Ѓ�ойна＃�\ Ѓ�оссиу�\ и\ Украина.\ \[lD4Nqa4_oXY\].webm ../../Edits
+: 1796750040:0;ls
+: 1796750046:0;mpv Ѓ�озстру�лу�в\ вату�\ \[179\].mp4
+: 1796750053:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Fidi-midi/videos
+: 1796750059:0;mv Ѓ�еймову�рна\ робота\ ву�д\ снайпера\ Ѓ�Ѓ�Ѓ�.\ \[204\].mp4 ../../Edits
+: 1796750062:0;mpv *
+: 1796750109:0;clear
+: 1796750110:0;cd ..
+: 1796750110:0;ls
+: 1796750111:0;clear
+: 1796750112:0;cd ..
+: 1796750115:0;ls
+: 1796750124:0;micro ~/.config/niri/env.kdl
+: 1796750127:0;micro ~/.config/niri/binds.kdl 
+: 1796750138:0;cd ..
+: 1796750139:0;ls
+: 1796750141:0;cd
+: 1796750144:0;cd Lunatik/03_Archive/Data\ Set\ 3/War\ in\ Ukraine/Edits
+: 1796750145:0;ls
+: 1796750146:0;mpv *
+: 1796753062:0;sudo pacman -Rns sway swayidle swaylock river-classic 
+: 1796753072:0;sudo pacman -S labwc
+: 1796753078:0;clear
+: 1796753079:0;labwc
+: 1796753083:0;cd .config
+: 1796753083:0;ls
+: 1796753111:0;rm -rf btop gtk-3.0 menus mpv pulse river Sandbox\ Interactive\ GmbH sway
+: 1796753114:0;cd unity3d
+: 1796753116:0;ls
+: 1796753117:0;imv *
+: 1796753128:0;cd Sandbox\ Interactive\ GmbH
+: 1796753131:0;imv *
+: 1796753263:0;cd ..
+: 1796753267:0;rm -rf Sandbox\ Interactive\ GmbH 
+: 1796753268:0;cd
+: 1796753271:0;clear
+: 1796753274:0;cd .config/labwc
+: 1796753274:0;ls
+: 1796753275:0;clear
+: 1796753276:0;micro rc.xml
+: 1796753326:0;cd .config/labwc
+: 1796753327:0;micro rc.xml
+: 1796753351:0;labwc
+: 1796753399:0;cd .config/labwc
+: 1796753899:0;sudo pacman -Rns labwc
+: 1796753903:0;clear
+: 1796753904:0;ls
+: 1796753905:0;fastfetch 
+: 1796753907:0;rm people_playground.tar.gz
+: 1796753908:0;ls
+: 1796753912:0;rm -rf Pictures 
+: 1796753914:0;cd .config
+: 1796753914:0;ls
+: 1796753921:0;rm -rf labwc dconf 
+: 1796753922:0;ls
+: 1796753947:0;sudo pacman -S powertop
+: 1796754005:0;clear
+: 1796754007:0;sudo powertop
+: 1796754087:0;cat /sys/class/power_supply/BAT0
+: 1796754096:0;cat /sys/class/power_supply/BAT0/power_now
+: 1796754107:0;upower -i /org/freedesktop/UPower/devices/battery_BAT0\
+
+: 1796754121:0;clear
+: 1796754121:0;cat /sys/class/power_supply/BAT0/current_now
+: 1796754127:0;cat /sys/class/power_supply/BAT0/capacity
+: 1796754131:0;cat /sys/class/power_supply/BAT0/capacity_level
+: 1796754134:0;cat /sys/class/power_supply/BAT0/cycle_count
+: 1796754136:0;cat /sys/class/power_supply/BAT0/energy_full
+: 1796754140:0;cat /sys/class/power_supply/BAT0/energy_now
+: 1796754176:0;clear
+: 1796754177:0;awk '{print $1/1000000 " W"}' /sys/class/power_supply/BAT0/power_now\
+
+: 1796754185:0;clear
+: 1796754288:0;clea
+: 1796754289:0;clear
+: 1796754292:0;cd .local/share
+: 1796754292:0;ls
+: 1796754296:0;chmod +x monitor.sh
+: 1796754297:0;./monitor.sh
+: 1796754452:0;cat result.txt
+: 1796754460:0;fastfetch 
+: 1796754531:0;cat monitor.sh
+: 1796754580:0;clear
+: 1796754608:0;micro monitor.sh
+: 1796754680:0;sudo pacman -S intel-gpu-tools
+: 1796754687:0;sudo intel_gpu_top
+: 1796755120:0;vainfo
+: 1796755172:0;reboot
+: 1796755203:0;sudo pacman -S xwallpaper
+: 1796755220:0;cp -r Lunatik/03_Archive/Data\ Set\ 2/Linux/dwm-Gruvbox .
+: 1796755221:0;cd dwm-Gruvbox
+: 1796755222:0;ls
+: 1796755223:0;cd configs
+: 1796755224:0;ls
+: 1796755232:0;sudo pacman -S xwallpaper
+: 1796755238:0;cat .zshrc
+: 1796755247:0;cat .xsession
+: 1796755252:0;cp .xsession ~/
+: 1796755253:0;cd ..
+: 1796755254:0;ls
+: 1796755255:0;cd grub
+: 1796755256:0;ls
+: 1796755259:0;cd ../configs
+: 1796755259:0;ls
+: 1796755261:0;cat install.sh
+: 1796755273:0;cd ../sddm
+: 1796755274:0;ls
+: 1796755278:0;sudo pacman -S sddm
+: 1796755286:0;./install.sh
+: 1796755289:0;cat install.
+: 1796755291:0;cat install.sh
+: 1796755292:0;clear
+: 1796755296:0;l
+: 1796755306:0;./install.sh
+: 1796755323:0;sudo mkdir -p /usr/share/xsessions
+: 1796755325:0;./install.sh
+: 1796755331:0;cd ..
+: 1796755331:0;ls
+: 1796755335:0;cd configs
+: 1796755335:0;ls
+: 1796755341:0;cd
+: 1796755342:0;startx
+: 1796755356:0;micro .xinitrc
+: 1796755362:0;l
+: 1796755365:0;cat .xinitrc
+: 1796755370:0;echo "exec dwm" > .xinitrc
+: 1796755373:0;kill 1542
+: 1796755383:0;kill 1562
+: 1796755387:0;startx
+: 1796755393:0;slstatus
+: 1796755404:0;mpv Lunatik/03_Archive/Data\ Set\ 3/extra-gavno-pack/twitch\ mellstroy\ ｃ�\ Ѓ�ама\ птиу�а\ у�ас\ в\ беде...\ \[7691793632256429330\].mp4 --loop 
+: 1796755442:0;btop
+: 1796755474:0;cd .helium
+: 1796755474:0;ls
+: 1796755478:0;./helium
+: 1796755505:0;sudo pacman -S xwallpaper picom
+: 1796755522:0;cd dwm-Gruvbox
+: 1796755522:0;ls
+: 1796755526:0;cd configs
+: 1796755527:0;ls
+: 1796755530:0;cd ../sddm
+: 1796755530:0;ls
+: 1796755532:0;./install.sh
+: 1796755540:0;sddm-greeter-qt6 --test-mode --theme /usr/share/sddm/themes/pixie
+: 1796755553:0;btop
+: 1796755570:0;slstatus
+: 1796755575:0;reboot
+: 1796755598:0;sddm-greeter-qt6 --test-mode --theme /usr/share/sddm/themes/pixie
+: 1796755607:0;sudo systemctl enable sddm.service
+: 1796755609:0;reboot
+: 1796755650:0;st
+: 1796755654:0;l
+: 1796755658:0;clear
+: 1796755659:0;btop
+: 1796755669:0;helium
+: 1796755679:0;cd .helium
+: 1796755681:0;./helium
+: 1796755699:0;xrandr --output DP-1 --mode 1920x1080 --rate 40\
+
+: 1796755705:0;xrandr
+: 1796755710:0;clear
+: 1796755716:0;xr
+: 1796755718:0;clear
+: 1796755720:0;xrandr
+: 1796755730:0;xrandr --output eDP-1 --mode 1920x1080 --rate 40.04\
+
+: 1796755743:0;reboot
+: 1796755777:0;cd .helium
+: 1796755781:0;btop
+: 1796755788:0;cd .local/share
+: 1796755790:0;./monitor.sh
+: 1796755796:0;./helium
+: 1796755883:0;cd .local/share
+: 1796755883:0;clear
+: 1796755884:0;ls
+: 1796755910:0;clear
+: 1796755914:0;cat result.txt
+: 1796755924:0;clear
+: 1796755940:0;cat result.txt
+: 1796755950:0;tail result.txt
+: 1796755953:0;tail result.txt 100
+: 1796755954:0;tail result.txt 
+: 1796755959:0;tail -100 result.txt 
+: 1796755974:0;btop
+: 1796756009:0;sudo systemctl disable sddm.service
+: 1796756029:0;kill 1001
+: 1796756063:0;pacman -Qqt > pkg
+: 1796756065:0;cat p
+: 1796756070:0;rm -rf .local 
+: 1796756071:0;clear
+: 1796756083:0;rm .Xauthority .xinitrc .xsession 
+: 1796756088:0;rm -rf dwm-Gruvbox Pictures 
+: 1796756090:0;pacman -Qqt > pkg
+: 1796756091:0;cat p
+: 1796756092:0;cat pkg
+: 1796756164:0;sudo pacman -Rns xwallpaper xorg-server xorg-xinit xorg-xwayland xorg-setxkbmap xorg-server-xephyr powertop intel-gpu-tools sddm picom wlr-randr 
+: 1796756172:0;sudo pacman -Rns xwallpaper xorg-server xorg-xinit xorg-setxkbmap xorg-server-xephyr powertop intel-gpu-tools sddm picom wlr-randr 
+: 1796756177:0;sudo pacman -Rns xwallpaper xorg-server xorg-xinit xorg-server-xephyr powertop intel-gpu-tools sddm picom wlr-randr 
+: 1796756183:0;pacman -Qqt > pkg
+: 1796756184:0;cat p
+: 1796756185:0;cat pkg
+: 1796756193:0;sudo pacman -Rns st
+: 1796756207:0;clear
+: 1796756208:0;fastfetch 
+: 1796756219:0;pacman -Qqt > pkg
+: 1796756220:0;cat pkg
+: 1796756238:0;sudo pacman -Rns xorg-xwininfo
+: 1796756246:0;sudo pacman -Rns base
+: 1796756262:0;sudo pacman -Rns make
+: 1796756267:0;sudo pacman -Rns base-devel
+: 1796756283:0;sudo pacman -Rns bluez-libs
+: 1796756301:0;cat pkg
+: 1796756313:0;btop
+: 1796756632:0;ls
+: 1796756635:0;fastfetch 
+: 1796756639:0;rm pkg
+: 1796756667:0;sudo pacman -S sway swayidle swaylock 
+: 1796756739:0;clear
+: 1796756739:0;ls
+: 1796756741:0;cd Lunatik
+: 1796756742:0;ls
+: 1796756753:0;mv ~/people_playground/Contraptions .
+: 1796756754:0;ls
+: 1796756757:0;cd 04_Projects/
+: 1796756757:0;ls
+: 1796756764:0;cd ../03_Archive/Data\ Set\ 2
+: 1796756764:0;ls
+: 1796756765:0;cd Linux
+: 1796756765:0;ls
+: 1796756767:0;cd sway
+: 1796756768:0;ls
+: 1796756769:0;cd sway
+: 1796756770:0;ls
+: 1796756777:0;mv config ../sway
+: 1796756779:0;mv config ../
+: 1796756779:0;ls
+: 1796756781:0;cd ..
+: 1796756785:0;rm -rf sway
+: 1796756785:0;ls
+: 1796756841:0;ду�
+: 1796756842:0;ls
+: 1796756842:0;cd ..
+: 1796756843:0;ls
+: 1796756918:0;ду�
+: 1796756919:0;ls
+: 1796756920:0;cd
+: 1796756921:0;ls
+: 1796756930:0;tar -czvf Lunatik.tar Lunatik 
+: 1796757073:0;ls
+: 1796757429:0;sudo tlp performance 
+: 1796758474:0;ду�
+: 1796758475:0;ls
+: 1796758479:0;cd people_playground/
+: 1796758480:0;ls
+: 1796758482:0;./People\ Playground.x86_64
+: 1796758493:0;ls
+: 1796758498:0;xwayland-satellite
+: 1796758501:0;cd people_playground/
+: 1796758503:0;./People\ Playground.x86_64
+: 1796758511:0;cat Logs\\1796746497-Main.log
+: 1796758553:0;ls
+: 1796758557:0;cat .zshrc
+: 1796758560:0;clear
+: 1796758561:0;ls
+: 1796758567:0;source ~/
+: 1796758569:0;source ~/.zshrc
+: 1796758573:0;cat Logs\\1796746497-Main.log
+: 1796758578:0;./People\ Playground.x86_64
+: 1796758606:0;clear
+: 1796758606:0;echo "SESSION=$XDG_SESSION_TYPE"\
+echo "DISPLAY=$DISPLAY"\
+echo "WAYLAND_DISPLAY=$WAYLAND_DISPLAY"\
+echo "XAUTHORITY=$XAUTHORITY"
+: 1796758619:0;clear
+: 1796758620:0;xdpyinfo | head
+: 1796758628:0;cat ~/.config/niri/env.kdl
+: 1796758633:0;cat ~/.config/niri/config.kdl
+: 1796758651:0;which xwayland-satellite\
+xwayland-satellite --version
+: 1796758658:0;clear
+: 1796758661:0;journalctl --user -b | grep -iE 'xwayland|satellite|X11 socket'
+: 1796758663:0;ls -la /tmp/.X11-unix/\
+ls -la "$XAUTHORITY"
+: 1796758682:0;env -u XAUTHORITY DISPLAY=:1 ./People\ Playground.x86_64
+: 1796758718:0;ls
+: 1796758719:0;clear
+: 1796758720:0;ls
+: 1796758732:0;cp ~/Lunatik/Contraptions .
+: 1796758736:0;cp -r ~/Lunatik/Contraptions .
+: 1796758740:0;xrandr --output eDP-1 --mode 1920x1080 --rate 40.04\
+
+: 1796758743:0;cd people_playground
+: 1796758745:0;env -u XAUTHORITY DISPLAY=:1 ./People\ Playground.x86_64
+: 1796758917:0;micro ???.xt
+: 1796758924:0;micro file.txt
+: 1796758936:0;cat file.txt
+: 1796759643:0;kill 0 0 0 0
+: 1796759957:0;mkdir t
+: 1796759959:0;mv Lunatik t
+: 1796759960:0;cd t
+: 1796759962:0;tar -xf Lunatik
+: 1796759963:0;ls
+: 1796759966:0;cd
+: 1796759969:0;tar -xf Lunatik.tar
+: 1796798322:0;sudo pacman -Suy systemd filesystem
+: 1796798355:0;sudo pacman -Suy systemd filesystem --overwrite '*'
+: 1796798384:0;sudo pacman -Qk | grep -v "0 missing files"
+: 1796798430:0;sudo dmesg| grep -iE "error|fails|sda
+: 1796798431:0;sudo dmesg| grep -iE "error|fails|sda"
+: 1796798534:0;sudo pacman -S $(sudo pacman -Qk | awk -F: '/missing files|missing file/ {print $1}' | sort -u)
+: 1796798834:0;reboot
+: 1796798842:0;sudo reboot
+: 1796798865:0;sudo pacman -S reboot
+: 1796799373:0;niri --session
+: 1796799766:0;lsblk
+: 1796799791:0;cd /mnt/
+: 1796799792:0;cd
+: 1796799815:0;sudo mkdir -p /mnt/usb\
+
+: 1796799824:0;sudo mount /dev/sdb1 /mnt/usb\
+
+: 1796799829:0;cd /mnt/usb
+: 1796799830:0;ls
+: 1796799831:0;cd EFI
+: 1796799831:0;ls
+: 1796799833:0;cd BOOT
+: 1796799833:0;ls
+: 1796799837:0;cd ../..
+: 1796799838:0;ls
+: 1796799839:0;l
+: 1796799840:0;cd EFI
+: 1796799841:0;l
+: 1796799842:0;cd BOOT
+: 1796799842:0;l
+: 1796799846:0;cd ..
+: 1796799849:0;ls
+: 1796799851:0;l
+: 1796799853:0;cd
+: 1796799878:0;sudo umount /mnt/usb\
+
+: 1796799882:0;sudo mount /dev/sdb2 /mnt/usb\
+
+: 1796799885:0;ls -lh /mnt/usb\
+
+: 1796799890:0;cd /mnt/usb/iso
+: 1796799890:0;ls
+: 1796799892:0;rm void.iso
+: 1796799897:0;sudo rm -f void.iso
+: 1796799905:0;cp ~/Downloads/void-live-x86_64-musl-20250202-xfce.iso .
+: 1796799910:0;sudo cp ~/Downloads/void-live-x86_64-musl-20250202-xfce.iso .
+: 1796799914:0;ls
+: 1796799918:0;cat file.txt
+: 1796799920:0;rm file.txt
+: 1796799921:0;rmdir Downloads
+: 1796799923:0;ls
+: 1796799929:0;rm -rf t 
+: 1796799934:0;rm -rf Lunatik 
+: 1796799936:0;tar -xf Lunatik.tar
+: 1796799949:0;sudo pacman -S tree
+: 1796799954:0;clear
+: 1796799955:0;l
+: 1796799957:0;du -sh *
+: 1796799963:0;tree
+: 1796799979:0;l
+: 1796799982:0;cd 04_Projects/sound
+: 1796799983:0;ls
+: 1796799986:0;l
+: 1796799988:0;ls ucm2
+: 1796799989:0;ls
+: 1796799991:0;cd ..
+: 1796799996:0;cd sound
+: 1796799999:0;micro fix-audio.sh
+: 1796800100:0;ls *
+: 1796800101:0;ls
+: 1796800103:0;cleear
+: 1796800105:0;clear
+: 1796800106:0;ls
+: 1796800113:0;cp fix-audio.sh fix-audio-void.sh 
+: 1796800114:0;ls
+: 1796800118:0;micro fix-audio-void.sh
+: 1796800122:0;micro 
+: 1796800124:0;micro fix-audio.sh
+: 1796800126:0;micro 
+: 1796800128:0;micro fix-audio-void.sh
+: 1796800141:0;cd
+: 1796800141:0;clear
+: 1796800142:0;ls
+: 1796800147:0;rm -rf Downloads Lunatik.tar people_playground 
+: 1796800148:0;ls
+: 1796800149:0;l
+: 1796800151:0;l .config
+: 1796800158:0;ls
+: 1796800163:0;tar -czvf Lunatik.tar Lunatik 
+: 1796800243:0;ду�
+: 1796800244:0;ls
+: 1796800277:0;l
+: 1796800285:0;mv .zsh_history zsh_history 
